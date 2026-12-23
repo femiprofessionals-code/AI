@@ -1,5 +1,5 @@
 import {G,B,M,P,F,TI,TM,FIN,MAIN,CARD,WANT,BIG,CAL,DOC,SIL,PRT,PASS,NUM,VS,LIST,QT,STAMP,AUD,TL,SPLIT,END,FRAMES,SRC,SY,RC,DS,SL,R,GO,GR,BL,RD,VW,slam,boom,pno,stp} from '../src/kit.js';
-export const cfg={title:['THE SON WHO COULD NOT','*OUTRUN THE NAME*'],tag:'HAMZA - PROMOTED, HUNTED, REPORTED DEAD',dates:'1989-2019',src:'US State Department. White House statement, 14 Sept 2019. CIA Abbottabad release. Growing Up bin Laden. News reporting 2009-2026.',next:['Young Osama: Jeddah','The 9/11 file']};
+export const cfg={title:['THE SON WHO COULD NOT','*OUTRUN THE NAME*'],tag:'HAMZA - PROMOTED, HUNTED, REPORTED DEAD',dates:'REPORTED KILLED 2019',src:'US State Department. White House statement, 14 Sept 2019. CIA Abbottabad release. Growing Up bin Laden. News reporting 2009-2026.',next:['Young Osama: Jeddah','The 9/11 file']};
 const REC=[['No exact date','NOT VERIFIED'],['No exact place','NOT VERIFIED']];
 export default{
 ch00:(s,w)=>({pre:2.4,tail:4.2,mood:[[0,'sad'],[s(6),'sad'],[s(11),'dark'],[s(16),'tense'],[s(18),'groove'],[s(26),'dark']],shots:[
@@ -37,7 +37,7 @@ ch01:(s,w)=>({pre:3.2,tail:.7,mood:[[-3.2,'dark'],[s(0),'groove'],[s(6),'tense']
  G(s(26),['doors',{}],()=>LIST('Every decision passed through',[['SECURITY',w(26,/security/)],['IDEOLOGY',w(26,/ideology/)],['*CONTROL*',w(26,/control/),'g']],{cap:150}),SY),
  G(s(27),['chairfile',{}],()=>VS('*HEIR*','A propaganda word','vs','*CHILD*','The human word',s(28)+.05,s(29)+.05,{y:290}),SY,{sh:'c',...pno(s(29)+.1)})]}),
 ch02:(s,w)=>({pre:3.2,tail:.7,mood:[[-3.2,'dark'],[s(0),'drive'],[s(5),'tense'],[s(9),'dark'],[s(13),'groove'],[s(19),'tense'],[s(25),'sad']],shots:[
- TM(2,'FOUR COUNTRIES,|ONE *SURNAME*',{c0:VW.wide,c1:VW.wide,pins:[['KANDAHAR',-2],['TEHRAN',-1.5],['ABBOTTABAD',-1]]}),
+ TM(2,'FOUR COUNTRIES,|ONE *SURNAME*',{nl:1,c0:VW.wide,c1:VW.wide,pins:[['ABBOTTABAD',-1]]}),
  M(s(0),{c0:VW.wide,c1:VW.wide,pins:[['JEDDAH',s(1)],['KHARTOUM',w(2,/Sudan/)],['KANDAHAR',w(3,/Afghanistan/)]],routes:[['JEDDAH','KHARTOUM',w(2,/Sudan/)-.2,1.2],['KHARTOUM','KANDAHAR',s(3),1.4]]},()=>LIST('It reads like an escape route',[['*SAUDI ARABIA*',s(1)+.05],['*SUDAN*',w(2,/Sudan/)],['*AFGHANISTAN*',w(3,/Afghanistan/)]],{cap:120,at:s(0)})),
  G(s(4),['trek',{}],()=>LIST('After 11 September 2001',[['*FLIGHT*',w(4,/flight/)],['*HIDING*',w(4,/hiding/)],['*SEPARATION*',w(4,/separation/)]],{cap:150}),RC),
  M(s(5),{c0:VW.reg,c1:VW.reg,st:{Iran:[GO,w(7,/Iran/)]},pins:[['KANDAHAR',s(5)],['TEHRAN',w(7,/Iran/)]],routes:[['KANDAHAR','TEHRAN',w(7,/fled/),1.6]]},()=>BIG('Not every wife and child took the same road','OTHERS FLED|TOWARD *IRAN*',w(7,/fled/),{cap:140,sub:'Najwa and Omar had already left',subAt:s(6)+.1})),
