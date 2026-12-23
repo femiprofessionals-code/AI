@@ -1,0 +1,5 @@
+- shekau.jpg: Boko Haram video still as used by US Rewards for Justice. NOT a free licence; used for identification and commentary, credited on screen.
+- baghdadi.jpg: US Army, 2004, public domain. michelle.jpg: White House, 7 May 2014, public domain.
+- parents.jpg, school.jpg (Yaroh Dauda): Voice of America, April 2014, public domain.
+- pantami.jpg: Ibnsidi, CC BY-SA 4.0, cropped. camp.jpg: Ifeatu Nnaobi, 2018, CC BY-SA 4.0.
+- geo.py reads build/ng.json (Nigerian states) and build/lakes.json: extracts of Natural Earth, public domain.
