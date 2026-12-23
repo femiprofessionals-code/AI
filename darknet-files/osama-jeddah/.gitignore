@@ -8,6 +8,7 @@ __pycache__/
 *.log
 deliver/*.mp4
 deliver/*.png
+deliver/*.jpg
 node_modules
 tts
 data
