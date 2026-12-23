@@ -41,7 +41,7 @@ ch01:(s,w)=>({pre:3.2,tail:.7,mood:[[-3.2,'dark'],[s(0),'tense'],[s(6),'dark'],[
  G(s(21),['pass',{}],()=>LIST('In Khartoum',[['ROADS',w(21,/Roads/)],['FARMS',w(21,/farms/)],['COMPANIES',w(21,/companies/)],['*PAYROLLS*',w(21,/payrolls/),'g']],{cap:130,y:120}),SY),
  F(s(22),['ledger',{ex:.55}],'obl',()=>BIG('A man with no country','A STATE WITHIN|A *STATE*',w(22,/state/),{cap:160}),{role:'Khartoum'}),
  G(s(23),['guest',{open:w(24,/welcome/)-s(23)}],()=>BIG('How? With','A *WELCOME*',w(24,/welcome/)-.2,{cap:210,sub:'Not a secret one. A political one.',subAt:s(25)}),SY,slam(w(24,/welcome/))),
- P(s(27),'muj1',()=>BIG('Before Sudan','*AFGHANISTAN*',w(27,/Afghanistan/),{cap:170,sub:'Where the network first took shape',subAt:w(27,/network/)}),['pass',{}]),
+ P(s(27),'jaji',()=>BIG('Before Sudan','*AFGHANISTAN*',w(27,/Afghanistan/),{cap:170,sub:'Where the network first took shape',subAt:w(27,/network/)}),['pass',{}]),
  G(s(29),['office',{}],()=>BIG('In Sudan it learned to wear','A *BUSINESS*|SUIT',w(29,/business/)-.2,{cap:200}),SY,slam(w(29,/suit/)))]}),
 ch02:(s,w)=>({pre:3.2,tail:.7,mood:[[-3.2,'dark'],[s(0),'tense'],[s(5),'groove'],[s(9),'drive'],[s(15),'sad'],[s(22),'tense'],[s(27),'dark']],shots:[
  TM(2,'KHARTOUM|*ARRIVAL*',{c0:VW.afr,c1:VW.sud,pins:[['KHARTOUM',-1.6]]}),
