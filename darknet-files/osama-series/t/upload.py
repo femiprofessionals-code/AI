@@ -2,7 +2,7 @@
 import sys,re,json,os
 exec(re.search(r'^C=\{.*?^\}',open('t/img.py').read(),re.S|re.M)[0])
 ALT=dict(re.findall(r"(\w+):'(\w+)'",re.search(r'const ALT=\{(.*?)\}',open('src/kit.js').read())[1]))
-IDX=json.load(open('img/index.json'))
+IDX=json.load(open('img/index.json'));_b=open(sys.argv[1]+'/build/main.js').read();IDX={k:v for k,v in IDX.items() if re.search(r'[{,]'+k+r':\{cr:',_b)}
 LV={'Young Osama':'https://youtu.be/PdehHY-14kY','9/11 file':'https://youtu.be/YfHl2hl1f4g','Gaddafi file':'https://youtu.be/1m8sKjwNuhw','Chibok file':'https://youtu.be/Zv19dZVImZQ'}
 BR=('Britannica, Osama bin Laden','https://www.britannica.com/biography/Osama-bin-Laden');CFR=('Council on Foreign Relations, profile','https://www.cfr.org/backgrounders/profile-osama-bin-laden')
 CL=('Clinton Presidential Library, finding aid','https://www.clintonlibrary.gov/research/archives/finding-aids/usama-bin-ladin');C4=('9/11 Commission Report, chapter 4','https://www.9-11commission.gov/report/911Report_Ch4.htm');C5=('9/11 Commission Report, chapter 5','https://www.9-11commission.gov/report/911Report_Ch5.htm')
@@ -39,7 +39,7 @@ It separates fact from allegation throughout: what the businesses were, what off
  s=[('EBSCO Research Starters, Sudan expels Osama bin Laden','https://www.ebsco.com/research-starters/diplomacy-and-international-relations/sudan-expels-osama-bin-laden/'),CL,C4,FC,CFR],
  lab='Business profits, the terms of any understanding with Turabi, the farm explosions, and the alleged March 1996 offer to hand him over. The 9/11 Commission found no credible evidence that Sudan made that offer to the United States.',q='Did expelling him from Sudan make the world safer, or give him Afghanistan?',lk=['Young Osama','9/11 file','Gaddafi file'],
  cap=['He did not hide in a cave. He kept a ledger.','The neighbours heard it first. What the accounts say, and what no court has tested.','Stripped of his citizenship in 1994, and still running a small state within a state.','A known house, known companies, known visitors. So why did no one move?','Expelled on 18 May 1996. Did it make the world safer?'],
- n=['No evidence in this video says bin Laden personally ordered the 1993 bombing. It is labelled not proved.','Omar al-Bashir is shown in a 2009 photograph; the events are from 1989 to 1996.'],pre=['Afghanistan and Taliban episodes: add their links once live.']),
+ n=['No evidence in this video says bin Laden personally ordered the 1993 bombing. It is labelled not proved.','The Afghan fighters photograph is from 1987 and the Tora Bora photograph is a general view, not pictures of bin Laden\'s own sites.'],pre=['Afghanistan and Taliban episodes: add their links once live.']),
 'ep6':dict(no='Episode 6. File 06 - The family and Hamza',t=['The Son Groomed To Replace Bin Laden (recommended)','Hamza - Heir, Fugitive, Reported Dead'],
  d='''A family photograph with the faces turned away. Children who paid for a father's choices. One son promoted as an heir, then designated, then priced with a reward, then reported dead.
 
@@ -67,10 +67,10 @@ if len(sys.argv)>2:print('\n'.join(x.title().replace(' ','-') for x in RT[ep]));
 used=[]
 for k in re.findall(r"'(\w+)'",src):
     k=k if k in IDX else ALT.get(k,k)
-    if k=='bashir' and 'bashir2' in IDX:k='bashir2'
+    if k=='bashir' and k not in IDX and 'bashir2' in IDX:k='bashir2'
     if k in IDX and k not in used:used.append(k)
 L={'CC BY-SA 2.0':'by-sa/2.0','CC BY 2.0':'by/2.0','CC BY-SA 3.0':'by-sa/3.0','CC BY 3.0':'by/3.0','CC BY-SA 4.0':'by-sa/4.0'}
-cr='\n'.join(f"{C[k][5]}: {C[k][0]} - https://commons.wikimedia.org/wiki/File:{C[k][4].replace(' ','_')}"+(f" - licence: https://creativecommons.org/licenses/{L[C[k][1]]}" if C[k][1] in L else '') for k in used)
+cr='\n'.join(f"{C[k][5]}: {C[k][0]+('' if C[k][1] in C[k][0] or 'ublic domain' in C[k][0] else ', '+C[k][1])} - https://commons.wikimedia.org/wiki/File:{C[k][4].replace(' ','_')}"+(f" - licence: https://creativecommons.org/licenses/{L[C[k][1]]}" if C[k][1] in L else '') for k in used)
 ch=open(ep+'/out/chapters.txt').read().strip();lk='\n'.join(f'{k}: {LV[k]}' for k in e['lk']);so='\n'.join(f'{a}: {b}' for a,b in e['s'])
 tag='#DarknetFiles #TrueCrime #History #Documentary'
 md=f'''# {e['t'][0].replace(' (recommended)','')}

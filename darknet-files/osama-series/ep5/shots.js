@@ -27,7 +27,8 @@ ch00:(s,w)=>({pre:2.4,tail:4.2,mood:[[0,'sad'],[s(5),'dark'],[s(7),'groove'],[s(
  G(s(29),['ledger',{ex:.6}],()=>BIG('This is Darknet Files','EPISODE *FIVE*|SUDAN EXILE',s(30)+.1,{cap:170}),SY,{hits:[[s(30)+.2,'slam'],[s(31)+.1,'stamp']]})]}),
 ch01:(s,w)=>({pre:3.2,tail:.7,mood:[[-3.2,'dark'],[s(0),'tense'],[s(6),'dark'],[s(10),'drive'],[s(13),'tense'],[s(18),'groove'],[s(23),'dark']],shots:[
  TI(1,'HOUSE ARREST|TO EXILE, *1991*','doors'),
- M(s(0),{c0:VW.gulf,c1:[47.6,28,14,1.0],st:{Iraq:[R,w(1,/Iraq/)],Kuwait:['#c0141f',w(1,/invaded/)],'Saudi Arabia':[GR,w(2,/Saudi/)]},pins:[['KUWAIT',w(1,/Kuwait/)-.2]],routes:[['IRAQ','KUWAIT',w(1,/invaded/)-.2,1]]},()=>BIG('1990: the break','IRAQ INVADES|*KUWAIT*',w(1,/invaded/),{cap:160})),
+ G(s(0),['plane',{}],()=>BIG('To understand Sudan, start with','THE *BREAK*|THAT SENT HIM',s(0)+.5,{cap:180}),SY),
+ M(s(1)-.1,{c0:VW.gulf,c1:[47.6,28,14,1.0],st:{Iraq:[R,w(1,/Iraq/)],Kuwait:['#c0141f',w(1,/invaded/)],'Saudi Arabia':[GR,w(2,/Saudi/)]},pins:[['KUWAIT',w(1,/Kuwait/)-.2]],routes:[['IRAQ','KUWAIT',w(1,/invaded/)-.2,1]]},()=>BIG('1990: the break','IRAQ INVADES|*KUWAIT*',w(1,/invaded/),{cap:160})),
  P(w(2,/accepted/)-.2,'bushfahd',()=>BIG('Saudi Arabia accepted','US *TROOPS*|ON ITS SOIL',w(2,/military/)-.3,{cap:150}),['talks',{}]),
  F(s(3),['camp',{ex:.55}],'obl',()=>BIG('For a veteran of the Afghan war','A *BETRAYAL*',w(3,/betrayal/),{cap:180,sub:'He had offered his own fighters instead',subAt:w(4,/offered/)}),{role:'1990',stamp:'REFUSED',stampAt:w(5,/refused/)},stp(w(5,/refused/))),
  G(s(6),['doors',{}],()=>LIST('A rupture. He spoke against',[['THE *ROYAL FAMILY*',w(7,/royal/)],['THE *FOREIGN TROOPS*',w(7,/foreign/)]],{w:830,cap:130,at:s(6)}),SY),

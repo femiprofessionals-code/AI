@@ -79,6 +79,12 @@
 "face": 0,
 "w": 1280
 },
+"obama": {
+"cr": "Photo: White House, public domain",
+"op": "50% 25%",
+"face": 0,
+"w": 1280
+},
 "biden": {
 "cr": "Photo: White House, public domain",
 "op": "50% 40%",
@@ -127,6 +133,12 @@
 "face": 0,
 "w": 600
 },
+"arlmem": {
+"cr": "Photo: Tim Evanson, CC BY-SA 2.0",
+"op": "50% 50%",
+"face": 0,
+"w": 1280
+},
 "sov1": {
 "cr": "Photo: RIA Novosti archive, A. Solomonov, CC BY-SA 3.0",
 "op": "50% 30%",
@@ -151,6 +163,12 @@
 "face": 0,
 "w": 816
 },
+"muj1": {
+"cr": "Photo: Erwin Lux, CC BY-SA 3.0",
+"op": "50% 50%",
+"face": 0,
+"w": 500
+},
 "tora": {
 "cr": "Photo: Jnordmar, public domain",
 "op": "50% 50%",
@@ -162,5 +180,11 @@
 "op": "50% 35%",
 "face": 0,
 "w": 1500
+},
+"pool": {
+"cr": "Photo: Ron Cogswell, CC BY 2.0",
+"op": "50% 55%",
+"face": 0,
+"w": 960
 }
 }
