@@ -18,8 +18,8 @@ const T=[
 ['bonus','Thumbnail-B','trash',[1.1,-4,0,1.3],[['NO PHONE',W,290],['NO CALLS',W,290],['ONE COURIER',R,232]],'BONUS FILE','',60],
 ['ep2','Thumbnail-B','site',[1.15,14,-2,1.3],[['HE HAD',W,290],['EVERYTHING',Y,270],['HE CHOSE MURDER',R,150]],'FILE 02 - JEDDAH','',150]];
 for(const [ep,f,im,[z,x,y,br],L,st,ex,ty,wb] of T){const src=S+im+'.jpg';if(!fs.existsSync(src.slice(7))){console.log('skip',ep,f);continue}
-await q.evaluate(h=>{document.body.innerHTML=h},`<div style="position:absolute;inset:0;overflow:hidden;background:#07060a"><img src="${src}" style="position:absolute;inset:0;width:1920px;height:1080px;object-fit:cover;transform:translate(${x}%,${y}%) scale(${z});filter:brightness(${br}) contrast(1.08) saturate(1.15)">
-<div style="position:absolute;inset:0;background:linear-gradient(90deg,#050408ee 0,#050408b8 38%,#05040800 68%)"></div>${ex}
+await q.evaluate(h=>{document.body.innerHTML=h},`<div style="position:absolute;inset:0;overflow:hidden;background:#050408"><img src="${src}" style="position:absolute;inset:0;width:1920px;height:1080px;object-fit:cover;transform:translate(${x}%,${y}%) scale(${z});filter:brightness(${br}) contrast(1.08) saturate(1.15)">
+<div style="position:absolute;inset:0;background:linear-gradient(90deg,#050408 0,#050408 19%,#050408b8 38%,#05040800 68%)"></div>${ex}
 ${wb?'<div style="position:absolute;inset:0;box-sizing:border-box;border:30px solid #c0141f"></div>':''}
 <div style="position:absolute;left:${wb?90:64}px;top:${ty}px">${L.map(([t,c,s])=>`<div style="font:400 ${s}px/1.1 Anton;color:${c};white-space:nowrap;text-shadow:0 8px 40px #000,0 3px 12px #000">${t}</div>`).join('')}</div>
 <div style="position:absolute;right:${wb?80:46}px;top:${wb?76:42}px;font:400 76px/1 Anton;background:#f1ead8;color:#c0141f;padding:12px 26px 18px;transform:rotate(3deg);border:7px solid #c0141f">${st}</div>
