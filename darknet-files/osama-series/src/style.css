@@ -48,3 +48,4 @@
 .pass{position:relative;width:520px;height:740px;background:linear-gradient(140deg,#15402c,#0b2417);border-radius:22px;box-shadow:0 50px 120px #000d,inset 0 0 0 3px #ffffff18;text-align:center;padding:52px 40px}.pass svg{width:230px;display:block;margin:0 auto 20px}.pass b{display:block;font:400 84px/1.15 Anton;color:#d9b25a;letter-spacing:.06em}.pass p{font:700 34px/1.3 Oswald;color:#e6d9b0;margin-top:14px}
 
 .prt{position:absolute;left:1425px;top:480px;width:800px;padding:14px;background:#e9e4d8;box-shadow:0 30px 80px #000c}.prt img{width:100%;display:block;filter:contrast(1.06) brightness(.9) saturate(.8) sepia(.08)}.reel .prt{left:540px;top:1140px;width:900px}
+:where(body:not(.reel)) .prt:not(.pol) > img{max-height:640px;object-fit:cover;object-position:50% 62%}
