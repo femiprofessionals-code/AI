@@ -1,0 +1,12 @@
+node_modules/
+build/
+*/build/
+*/vo/
+*/out/
+*/deliver/
+__pycache__/
+*.log
+nohup.out
+node_modules
+tts
+data

@@ -1,0 +1,5 @@
+// node pick.mjs name:idx ... -> build/pick.jpg
+import {createRequire} from 'module';const {chromium}=createRequire('/')('playwright');import fs from 'fs';
+const b=await chromium.launch({args:['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']});fs.rmSync('build/pk',{recursive:true,force:true});fs.mkdirSync('build/pk');let j=0;
+const by={};for(const a of process.argv.slice(2)){const[n,i]=a.split(':');(by[n]??=[]).push(...i.split(',').map(Number))}
+await Promise.all(Object.entries(by).map(async([n,I])=>{const p=await b.newPage({viewport:n[0]=='r'?{width:1080,height:1920}:{width:1920,height:1080}});p.on('pageerror',e=>console.log(n,e.message));await p.goto('file://'+process.cwd()+'/build/index.html');const M=await p.evaluate(x=>F.init(x),n);for(const i of I){const s=M.shots[i];await p.evaluate(t=>F.seek(t),s.t+(s.e-s.t)*.92);await p.screenshot({path:`build/pk/${n}_${String(i).padStart(2,'0')}.jpg`,type:'jpeg'})}await p.close()}));await b.close();

@@ -1,0 +1,104 @@
+{
+"obl": {
+"cr": "Photo: Hamid Mir, CC BY-SA 3.0",
+"op": "50% 20%",
+"w": 400
+},
+"zaw": {
+"cr": "Photo: Hamid Mir, CC BY-SA 3.0",
+"op": "50% 20%",
+"w": 323
+},
+"ksm": {
+"cr": "Photo: CIA, public domain",
+"op": "45% 30%",
+"w": 1920
+},
+"ksm22": {
+"cr": "Photo: US Dept of Defense, public domain",
+"op": "50% 0%",
+"w": 655
+},
+"zub": {
+"cr": "Photo: US Dept of Defense, public domain",
+"op": "50% 20%",
+"w": 223
+},
+"fahd": {
+"cr": "Photo: Public domain, via Wikimedia Commons",
+"op": "50% 15%",
+"w": 632
+},
+"wtc93": {
+"cr": "Photo: Bureau of ATF, public domain",
+"op": "50% 50%",
+"face": 0,
+"w": 400
+},
+"wtc93b": {
+"cr": "Photo: FBI, public domain",
+"op": "50% 45%",
+"face": 0,
+"w": 320
+},
+"comp": {
+"cr": "Photo: Sajjad Ali Qureshi, CC BY-SA 2.0",
+"op": "50% 50%",
+"face": 0,
+"w": 631
+},
+"compair": {
+"cr": "Photo: CIA, public domain",
+"op": "50% 50%",
+"face": 0,
+"w": 976
+},
+"cole": {
+"cr": "Photo: US Navy, public domain",
+"op": "50% 55%",
+"face": 0,
+"w": 900
+},
+"nairobi2": {
+"cr": "Photo: US government, public domain",
+"op": "50% 45%",
+"face": 0,
+"w": 286
+},
+"dar": {
+"cr": "Photo: US State Department, public domain",
+"op": "50% 50%",
+"face": 0,
+"w": 600
+},
+"sov1": {
+"cr": "Photo: RIA Novosti archive, A. Solomonov, CC BY-SA 3.0",
+"op": "50% 30%",
+"face": 0,
+"w": 749
+},
+"sov2": {
+"cr": "Photo: RIA Novosti archive, Yuriy Somov, CC BY-SA 3.0",
+"op": "50% 60%",
+"face": 0,
+"w": 1024
+},
+"palace": {
+"cr": "Photo: Mikhail Evstafiev, CC BY-SA 3.0",
+"op": "50% 40%",
+"face": 0,
+"w": 600
+},
+"jaji": {
+"cr": "Photo: Erwin Lux, CC BY-SA 3.0",
+"op": "50% 50%",
+"face": 0,
+"w": 816
+},
+"rawa": {
+"cr": "Photo: RAWA, CC BY 3.0",
+"op": "50% 35%",
+"face": 0,
+"w": 1500
+}
+}

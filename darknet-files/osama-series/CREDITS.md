@@ -1,0 +1,24 @@
+# Photo credits
+
+Photographs are shown unaltered apart from cropping, scaling and an overall darkening for readability. Each credit is also shown on screen.
+
+| Picture | Credit | Licence | Source |
+|---|---|---|---|
+| Osama bin Laden | Hamid Mir | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Osama_bin_Laden_portrait.jpg |
+| Ayman al-Zawahiri | Hamid Mir | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Ayman_al-Zawahiri_portrait.JPG |
+| Khalid Sheikh Mohammed, 2003 | CIA, public domain | Public domain | https://commons.wikimedia.org/wiki/File:Khalid_Shaikh_Mohammed_after_capture.jpg |
+| Khalid Sheikh Mohammed, 2022 | US Dept of Defense, public domain | Public domain | https://commons.wikimedia.org/wiki/File:Khalid_Sheikh_Mohammed_2022.jpg |
+| Abu Zubaydah | US Dept of Defense, public domain | Public domain | https://commons.wikimedia.org/wiki/File:Abu_Zubaydah.jpg |
+| King Fahd | Public domain, via Wikimedia Commons | Public domain | https://commons.wikimedia.org/wiki/File:Fahd_of_Saudi_Arabia_Portrait.jpg |
+| World Trade Center garage, 1993 | Bureau of ATF, public domain | Public domain | https://commons.wikimedia.org/wiki/File:WTC_1993_ATF_Commons.jpg |
+| World Trade Center bomb crater, 1993 | FBI, public domain | Public domain | https://commons.wikimedia.org/wiki/File:1993_World_Trade_Center_bombing_debris.jpg |
+| The Abbottabad compound | Sajjad Ali Qureshi, CC BY-SA 2.0 | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Osama_bin_Laden_compound1.jpg |
+| The Abbottabad compound from above | CIA, public domain | Public domain | https://commons.wikimedia.org/wiki/File:CIA_aerial_view_Osama_bin_Laden_compound_Abbottabad.jpg |
+| USS Cole carried home, 2000 | US Navy, public domain | Public domain | https://commons.wikimedia.org/wiki/File:MV_Blue_Marlin_carrying_USS_Cole.jpg |
+| Nairobi after the bombing, 1998 | US government, public domain | Public domain | https://commons.wikimedia.org/wiki/File:Kenya_bombing_2.jpg |
+| Dar es Salaam, August 1998 | US State Department, public domain | Public domain | https://commons.wikimedia.org/wiki/File:The_U.S._Embassy_in_Dar_es_Salaam,_Tanzania,_in_the_aftermath_of_the_August_7,_1998,_al-Qaida_suicide_bombing.jpg |
+| Soviet withdrawal | RIA Novosti archive, A. Solomonov, CC BY-SA 3.0 | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:RIAN_archive_58833_Withdrawal_of_Soviet_troops_from_Afghanistan.jpg |
+| Soviet withdrawal | RIA Novosti archive, Yuriy Somov, CC BY-SA 3.0 | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:RIAN_archive_644461_First_stage_in_the_Soviet_troop_withdrawal_from_Afghanistan.jpg |
+| Amin palace, Kabul | Mikhail Evstafiev, CC BY-SA 3.0 | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Evstafiev-40th_army_HQ-Amin-palace-Kabul.jpg |
+| Jaji, Paktia, 1984 | Erwin Lux, CC BY-SA 3.0 | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:August_1984_-_captured_field_guns_in_Jaji,_Paktia.jpg |
+| Afghan women protest the Taliban, Peshawar 1998 | RAWA, CC BY 3.0 | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:RAWA_protest_rally_against_Taliban_in_Peshawar_April28-1998.jpg |
