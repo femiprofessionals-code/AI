@@ -1,0 +1,21 @@
+import * as G from './gl.js';import {X} from './lib.js';import SH from './shots.js';import RE from './reels.js';
+const st=document.getElementById('st'),gl=document.createElement('div'),ui=document.createElement('div');gl.id='gl';ui.id='ui';st.append(gl,ui);gl.append(G.cv);G.cv.style.cssText='width:100%;height:100%;display:block';
+const KEY=/^(\d[\d,]*|Sankoh('s)?|Foday|Saybana|Sierra|Leone('s|ans)?|Leonean|Kono|Kenema|Kailahun|Freetown|Liberia('s)?|Taylor('s)?|Charles|RUF('s)?|Revolutionary|Front|diamonds?|diamond|stone|stones|bullets|rifle|child|children|war|army|fear|terror|Antwerp|Lomé|Kabbah|ECOMOG|UNAMSIL|Chibok|Borno|Shekau('s)?|Boko|Haram|Nigeria('s)?|Nigerian|Nigerian-led|amnesty|pardon|hostages?|vice|president|convicted|allegations|accusation|verdict|court|promise|thousand|million|seventeen|eleven|dig|carry|cross|sell|rearm|Dig|Kimberley|Libya|Guinea|Britain|UNICEF|Sesay|Kallon|Gbao|Nuremberg|peace|justice|murder|rape|amputation|amputations|died|killed|DARKNET|Darknet|Files|subscribe|nothing|never|fifty-year|treason|coup)$/;
+let S,C,W,PRE,END,reel;
+const chunks=()=>{C=[];let c=[];const mx=reel?17:30;const fl=()=>{if(c.length)C.push(c);c=[]};W.w.forEach((q,i)=>{const L=c.map(x=>x[0]).join(' ').length;if(c.length&&(c[0][1]!=q[1]||L+q[0].length+1>mx))fl();c.push(q);if(/[.?!:;,]$/.test(q[0])&&(c.map(x=>x[0]).join(' ').length>(reel?6:11)||/[.?!:]$/.test(q[0])))fl()});fl()};
+window.F={init:async(name)=>{const D=window.DATA[name];W=D;reel=name[0]=='r';X.reel=reel;if(reel)st.className='reel';G.setPortrait(reel);G.size(...(reel?[864,800]:[1280,720]));
+ for(const f of['400 20px Anton','700 20px Oswald','700 20px Inter','400 20px Elite'])await document.fonts.load(f);
+ const s=i=>i>=W.s.length?W.end:W.s[i][0],w=(i,re,n=0)=>{const q=W.w.filter(x=>x[1]==i&&re.test(x[0]))[n];if(!q)throw Error(`${name} s${i} ${re}`);return q[2]};
+ const d=(reel?RE:SH)[name](s,w);PRE=d.pre;END=W.end+PRE+d.tail;S=d.shots.map(q=>({...q,t:q.t}));S.forEach((q,i)=>{q.e=i+1<S.length?S[i+1].t:END-PRE;if(q.e<=q.t)throw Error(`${name} shot ${i} order ${q.t} ${q.e}`)});chunks();
+ return{pre:PRE,end:END,n:Math.round(END*30),mood:d.mood||[],shots:S.map(q=>({t:q.t+PRE,e:q.e+PRE,fx:q.fx||'',hits:(q.hits||[]).map(h=>[h[0]+PRE,h[1]])}))}},
+seek:T=>{const n=T-PRE;let i=S.findIndex((q,j)=>n<q.e-1e-6);if(i<0)i=S.length-1;const q=S[i],l=n-q.t,d=q.e-q.t;X.now=n;performance.X=n;X.t0=q.t;let lab='',map='';
+ if(q.gl){const[nm,o0]=q.gl;const o={...o0};if(nm=='map'){const z=v=>v-q.t;o.pins=(o.pins||[]).map(p=>[p[0],p[1]==null?-9:z(p[1]),p[2]]);o.routes=(o.routes||[]).map(p=>[p[0],p[1],z(p[2]),p[3],p[4]]);o.names=(o.names||[]).map(p=>[p[0],p[1]==null?-9:z(p[1]),p[2]]);o.hi=Object.fromEntries(Object.entries(o.hi||{}).map(([k,v])=>[k,[v[0],v[1]==null?-9:z(v[1])]]))}
+  G.draw(nm,l,G.clamp(l/d),o);gl.style.display='block';gl.style.opacity=q.go??1;map=G.LAB.filter(a=>a[3]).map(a=>`<div class="ml ${a[5]&&a[4]}" style="left:${reel?a[1]/100*1080:a[1]/100*1920}px;top:${reel?560+a[2]*10:a[2]*10.8}px;opacity:${a[4]}">${a[0]}</div>`).join('');
+  map=G.LAB.filter(a=>a[3]).map(a=>`<div class="ml ${a[5]}" style="left:${a[1]/100*(reel?1080:1920)}px;top:${reel?560+a[2]*10:a[2]*10.8}px;opacity:${a[4]}">${a[0]}</div>`).join('')}
+ else gl.style.display='none';
+ let cap='';const c=C.find((c,j)=>n>=c[0][2]-.06&&n<(C[j+1]?Math.min(C[j+1][0][2]-.06,c[c.length-1][3]+.45):c[c.length-1][3]+.45));
+ if(c&&!q.nocap)cap=`<div class=cp>${c.map((x,j)=>{const f=n<x[2]-.03,nw=!f&&(j==c.length-1||n<c[j+1][2]-.03);return`<span class="${f?'f':''} ${nw?'n':''} ${!reel&&KEY.test(x[0].replace(/[.,?!:;]/g,''))?'y':''}">${x[0]}</span>`}).join(' ')}</div>`;
+ const fi=q.fx=='flash'?`<div class=fx style="background:#fff;opacity:${.75*Math.pow(1-G.clamp(l/.28),2)}"></div>`:`<div class=fx style="background:#000;opacity:${(i==0?(reel?0:1):.55)*(1-G.clamp(l/(i==0?.8:.22)))}"></div>`;
+ const fo=i==S.length-1?`<div class=fx style="background:#000;opacity:${G.clamp((T-(END-(reel?.25:.5)))/(reel?.25:.5))}"></div>`:'';
+ ui.innerHTML=(q.gl?`${q.sh===0?'':`<div class="shl ${q.sh||''}"></div>`}<div class=vg></div>`:'')+(q.bg?`<div class="bg ${q.bg}"></div>`:'')+map+(q.dom?q.dom(l,d):'')+`<div class=hd>DARKNET <b>FILES</b></div>`+(q.lb?`<div class=lb>${q.lb}</div>`:'')+cap+fi+fo}};
+window.READY=1;
