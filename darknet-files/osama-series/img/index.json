@@ -24,6 +24,21 @@
 "op": "50% 20%",
 "w": 223
 },
+"zub24": {
+"cr": "Photo: US Dept of Defense, public domain",
+"op": "50% 10%",
+"w": 500
+},
+"hamza": {
+"cr": "Photo: CIA release 2017, via NJ Homeland Security, public domain",
+"op": "50% 20%",
+"w": 250
+},
+"bashir": {
+"cr": "Photo: Public domain, via Wikimedia Commons",
+"op": "50% 15%",
+"w": 500
+},
 "bashir2": {
 "cr": "Photo: US Navy, public domain",
 "op": "50% 25%",
@@ -58,6 +73,18 @@
 "face": 0,
 "w": 320
 },
+"sit": {
+"cr": "Photo: Pete Souza, White House, public domain",
+"op": "50% 35%",
+"face": 0,
+"w": 1280
+},
+"biden": {
+"cr": "Photo: White House, public domain",
+"op": "50% 40%",
+"face": 0,
+"w": 960
+},
 "comp": {
 "cr": "Photo: Sajjad Ali Qureshi, CC BY-SA 2.0",
 "op": "50% 50%",
@@ -81,6 +108,12 @@
 "op": "50% 55%",
 "face": 0,
 "w": 1280
+},
+"nairobi": {
+"cr": "Photo: US Air Force, public domain",
+"op": "50% 45%",
+"face": 0,
+"w": 500
 },
 "nairobi2": {
 "cr": "Photo: US government, public domain",

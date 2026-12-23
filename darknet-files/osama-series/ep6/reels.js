@@ -35,7 +35,7 @@ reel3:(s,w)=>({pre:.35,tail:2.4,mood:[[0,'tense'],[s(3),'drive'],[s(9),'sad'],[s
  G(s(12),V('chairfile'),()=>LIST('Heir is a propaganda word',[['NO *THRONE*',s(13)+.05],['NO *CROWN*',s(14)+.05],['*A SURNAME, A CHOICE*',w(15,/surname/),'g']],{cap:108}),SY,{hits:[[s(13)+.1,'stamp'],[s(14)+.1,'stamp'],[w(15,/choice/),'slam']]}),
  FINR(s,16,'The son groomed to replace him?',V('chairfile',{ex:.7}))]}),
 reel4:(s,w)=>({pre:.35,tail:2.4,mood:[[0,'drive'],[s(3),'tense'],[s(8),'dark']],shots:[
- B(-.35,'red',()=>WANT('HAMZA BIN LADEN','hamza','UP TO $1,000,000','Identification or location',-1.2,-1.1,{rs:.98,ry:1110,head:'REWARD, 2019',op:'50% 20%'})+BIG('The reward','UP TO *$1 MILLION*',-1.1,{cap:165})+BT(4,'The reward',-1),'Summary card, made for this video',slam(-.15)),
+ B(-.35,'red',()=>WANT('HAMZA BIN LADEN','hamza','UP TO $1,000,000','Identification or location',-1.2,-1.1,{rs:.98,ry:1110,head:'REWARD, 2019',op:'50% 20%'})+BIG('The reward','UP TO *$1 MILLION*',-1.1,{cap:165})+BT(4,'The reward',-1),'Summary card - photo: CIA release 2017, via NJ Homeland Security',slam(-.15)),
  G(s(1),['desk1',{}],()=>DOC('US designation, 2017',[1,['Hamza bin Laden',w(1,/Hamza/)],['Global Terrorist',w(1,/Global/)],2],s(1),{rs:.86,ry:1090,stamp:'DESIGNATED',stampAt:w(1,/Terrorist/),sy:600,ss:96})+BIG('January 2017','*DESIGNATED*',w(1,/designated/),{cap:180}),DS,stp(w(1,/Terrorist/))),
  G(s(2),['screens',{}],()=>BIG('2019: offered for information','UP TO|*$1 MILLION*',w(2,/million/)-.4),SY,slam(w(2,/million/))),
  G(s(3),['gavel',{}],()=>BIG('Not a conviction','A *TOOL*',w(4,/tool/)-.2),SY),

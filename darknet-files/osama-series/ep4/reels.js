@@ -20,7 +20,7 @@ reel2:(s,w)=>({pre:.35,tail:2.4,mood:[[0,'tense'],[s(2),'groove'],[s(5),'sad']],
  G(s(2),['court',{}],()=>LIST('Trial evidence described',[['LEADERSHIP',w(2,/leadership/)],['RECRUITS',w(2,/recruits/)],['*PLANNING SPACE*',w(2,/planning/),'g']],{cap:130}),SY),
  G(s(3),V('cave'),()=>BIG('Not','A *CAVE*',w(3,/cave/)-.2),SY),
  G(s(4),V('tarnak',{a:[-.4,2,7.6,0,1.6,-4,44],b:[0,1.9,6,0,1.6,-4,44]}),()=>LIST('A compound with',[['GATES',w(4,/gates/)],['GUARDS',w(4,/guards/)],['*A HOST*',w(4,/host/),'g']],{cap:130}),RC,slam(w(4,/shut/))),
- P(s(5),'nairobi',()=>BIG('The price of that safety','*NAIROBI*|1998',w(5,/Nairobi/)-.2),['candles',{}],pno(w(5,/victims/))),
+ P(s(5),'nairobi2',()=>BIG('The price of that safety','*NAIROBI*|1998',w(5,/Nairobi/)-.2),['candles',{}],pno(w(5,/victims/))),
  G(w(5,/full/)-.3,V('letter'),()=>BIG('A war','DECLARED IN|*WRITING*',w(5,/declared/)-.4),SY),
  FINR(s,6,'The farm at the centre of a war',V('tarnak',{ex:.6}))]}),
 reel3:(s,w)=>({pre:.35,tail:2.4,mood:[[0,'tense'],[s(4),'drive'],[s(7),'sad'],[s(8),'groove']],shots:[
