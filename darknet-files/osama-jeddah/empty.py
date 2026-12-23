@@ -14,4 +14,4 @@ def f(c):
         i+=1
     return c,o
 import glob,os
-for x in ThreadPoolExecutor(4).map(f,[f'ch0{i}' for i in range(8)]+[os.path.basename(x) for x in sorted(glob.glob('deliver/Reel*'))]):print(*x)
+for x in ThreadPoolExecutor(4).map(f,([] if 'reels' in sys.argv else [f'ch0{i}' for i in range(8)])+[os.path.basename(x) for x in sorted(glob.glob('deliver/Reel*'))]):print(*x)

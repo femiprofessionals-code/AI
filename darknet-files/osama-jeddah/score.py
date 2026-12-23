@@ -98,10 +98,10 @@ W=np.stack([fftconvolve(wet[:,c],ir[:,c])[:N] for c in(0,1)],1);mus=dry[:N]+W*.8
 raw=subprocess.run(['ffmpeg','-v','error','-i',f'vo/{name}.wav','-af','highpass=65,equalizer=f=180:t=q:w=1:g=1.5,equalizer=f=3400:t=q:w=1.2:g=1.8,acompressor=threshold=-24dB:ratio=2.6:attack=8:release=140:makeup=1.6,aresample=48000','-ac','1','-f','f32le','-'],capture_output=True).stdout
 v=np.frombuffer(raw,np.float32).astype(float)
 def lufs(x):
-    k=sosfilt(butter(2,60,'high',fs=SR,output='sos'),x);k=k+.58*sosfilt(butter(2,1700,'high',fs=SR,output='sos'),k);h=SR//10;p=np.convolve(k**2,np.ones(4*h)/(4*h),'same')[::h];p=p[p>1e-7];p=p[p>p.mean()*.1];return -.691+10*np.log10(p.mean()*2)
+    k=sosfilt(butter(2,60,'high',fs=SR,output='sos'),x);k=k+.58*sosfilt(butter(2,1700,'high',fs=SR,output='sos'),k);h=SR//10;p=fftconvolve(k**2,np.ones(4*h)/(4*h),'same')[::h];p=p[p>1e-7];p=p[p>p.mean()*.1];return -.691+10*np.log10(p.mean()*2)
 v*=10**((-16.6-lufs(v))/20);V=np.zeros(N);i=int(pre*SR);v=v[:N-i];V[i:i+len(v)]=v
 # music sits low and dips further under speech
-envv=np.convolve(np.abs(V),np.ones(9600)/9600,'same');duck=1-.73*np.clip(envv/.05,0,1);duck=np.convolve(duck,np.ones(7200)/7200,'same')
+envv=fftconvolve(np.abs(V),np.ones(9600)/9600,'same');duck=1-.73*np.clip(envv/.05,0,1);duck=fftconvolve(duck,np.ones(7200)/7200,'same')
 loud=np.sqrt(np.mean(mus**2));mus*=10**(-22.5/20)/loud
 mus*=np.clip(np.arange(N)/SR/.3,0,1)[:,None]*np.clip((E-np.arange(N)/SR)/(.25 if name[0]=='r' else .5),0,1)[:,None]
 mix=mus*duck[:,None]+V[:,None]
