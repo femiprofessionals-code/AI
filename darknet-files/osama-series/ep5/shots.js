@@ -3,7 +3,7 @@ export const cfg={title:['SUDAN *EXILE*'],tag:'HE BUILT AN EMPIRE OF FRONTS',dat
 const FG=['farm',{}];
 export default{
 ch00:(s,w)=>({pre:2.4,tail:4.2,mood:[[0,'sad'],[s(5),'dark'],[s(7),'groove'],[s(11),'tense'],[s(14),'drive'],[s(18),'groove'],[s(23),'sad'],[s(27),'dark']],shots:[
- G(-2.4,['beams',{ex:.8}],null,SY,{hits:[[-1.9,'boom']]}),
+ G(-2.4,['candles',{ex:.8}],null,SY,{hits:[[-1.9,'boom']]}),
  P(s(0),'wtc93b',()=>BIG('World Trade Center, 26 February 1993','*SIX* PEOPLE|KILLED',w(0,/Six/),{cap:170}),['candles',{}],pno(w(0,/killed/))),
  G(s(1),['candles',{}],()=>LIST('More than a thousand injured',[['OFFICE WORKERS',w(2,/workers/)-.4],['VISITORS',w(3,/Visitors/)],['*PEOPLE AT WORK*',w(4,/work/)-.3,'g']],{w:830,cap:130,at:s(1)}),SY),
  G(s(5),['ledger',{}],()=>LIST('This episode is not really about',[['A FARM',w(5,/farm/)-.1],['A LEDGER',w(5,/ledger/)-.1],['A ROAD IN SUDAN',w(5,/road/)-.1]],{cap:130,at:s(5)}),SY),
@@ -95,9 +95,9 @@ ch04:(s,w)=>({pre:3.2,tail:.7,mood:[[-3.2,'dark'],[s(0),'tense'],[s(5),'sad'],[s
  G(s(16),['farm',{}],()=>BIG('The hardest question','WHY WAS HE|ALLOWED TO *STAY*?',w(17,/why/),{cap:140}),SY),
  G(s(18),['chairfile',{}],()=>LIST('Three parts of the answer',[['SUDANESE *POLITICS*',w(18,/Sudanese/)],['*WATCHING* IS NOT ACTING',w(19,/watching/)],['SEEN AS A *FINANCIER*',w(20,/financier/)]],{w:840,cap:116,at:s(18)}),SY),
  G(w(20,/not/)-.2,['board',{}],()=>BIG('Not yet seen as','AN ORGANISER OF|*MASS CASUALTIES*',w(20,/organiser/),{cap:135}),SY),
- G(s(21),['beams',{ex:.7}],()=>BIG('Then came','AN *ATTACK*',w(21,/attack/),{cap:220}),SY,boom(w(21,/attack/)))]}),
+ P(s(21),'wtc93b',()=>BIG('Then came','AN *ATTACK*',w(21,/attack/),{cap:180}),['candles',{}],boom(w(21,/attack/)))]}),
 ch05:(s,w)=>({pre:3.2,tail:.7,mood:[[-3.2,'dark'],[s(0),'sad'],[s(4),'tense'],[s(9),'drive'],[s(14),'tense'],[s(19),'groove'],[s(24),'dark']],shots:[
- TI(5,'1993, AND THE|*ISOLATION* CAMPAIGN','beams'),
+ TI(5,'1993, AND THE|*ISOLATION* CAMPAIGN','town'),
  P(s(0),'wtc93',()=>BIG('26 February 1993. New York','A *TRUCK*|BOMB',w(0,/truck/),{cap:190}),['beams',{}],boom(w(0,/exploded/))),
  G(s(1),['candles',{}],()=>NUM('People killed',6,'More than a thousand injured',w(1,/Six/)-.1,{red:1,cap:400}),SY,{sh:'c',...pno(w(1,/killed/))}),
  F(s(3),['court',{ex:1.6}],'yousef',()=>BIG('Led by','RAMZI|*YOUSEF*',w(3,/Ramzi/),{cap:200}),{stamp:'CONVICTED',stampAt:w(3,/convicted/)},stp(w(3,/convicted/))),

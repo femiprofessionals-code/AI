@@ -112,7 +112,7 @@ ch04:(s,w)=>({pre:3.2,tail:.7,mood:[[-3.2,'dark'],[s(0),'tense'],[s(8),'drive'],
 ch05:(s,w)=>({pre:3.2,tail:.7,mood:[[-3.2,'dark'],[s(0),'tense'],[s(5),'groove'],[s(14),'drive'],[s(22),'sad'],[s(26),'dark']],shots:[
  TI(5,'1988: THE BASE|*IS BORN*','ledger'),
  G(s(0),['ledger',{ex:.6}],()=>TL([['August','AL-QAEDA *FOUNDED*'.replace(/\*/g,''),s(0)+.2],['November 1989','AZZAM KILLED',w(0,/death/)-.2]],{y:300}),SY,{sh:'c'}),
- M(s(1),{c0:VW.af,c1:VW.pes,pins:[['PESHAWAR',s(1)+.1]]},()=>CAL('AUGUST','1988','Peshawar',s(1)+.1,{pos:1500,sc:.8,y:640})+BIG('Bin Laden and a small circle','FOUNDED|*AL-QAEDA*',w(1,/founded/),{cap:180}),{hits:[[w(1,/al-Qaeda/),'slam'],[w(1,/al-Qaeda/),'boom']]}),
+ M(s(1),{c0:VW.af,c1:VW.pes,pins:[]},()=>CAL('AUGUST','1988','Peshawar',s(1)+.1,{pos:1500,sc:.8,y:640})+BIG('Bin Laden and a small circle','FOUNDED|*AL-QAEDA*',w(1,/founded/),{cap:180}),{hits:[[w(1,/al-Qaeda/),'slam'],[w(1,/al-Qaeda/),'boom']]}),
  G(s(2),['cave',{}],()=>BIG('The name means','THE *BASE*',w(2,/Base/),{cap:220}),SY,slam(w(2,/Base/))),
  G(s(3),['ledger',{a:[.9,1.3,1.6,.2,0,0,36],b:[.6,1.1,1.4,.2,0,0,36]}],()=>AUD('Why that name?',[['A base of operations',w(3,/operations/)-.3,'DISPUTED',w(3,/disputed/)],['A database of fighters',w(3,/database/),'DISPUTED',w(3,/disputed/)+.1],['Founded in Peshawar, August 1988',s(4)+.1,'REPORTED',w(4,/widely/)]],{w:1200,y:190,fs:56}),DS),
  G(s(5),['talks',{}],()=>BIG('Not a mass army on day one','A SMALL|*CORE*',w(6,/small/),{cap:200}),SY),

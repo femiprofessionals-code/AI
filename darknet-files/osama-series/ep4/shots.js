@@ -147,7 +147,7 @@ ch06:(s,w)=>({pre:3.2,tail:.7,mood:[[-3.2,'dark'],[s(0),'tense'],[s(7),'groove']
  G(s(35),['guest',{a:[.5,1.5,4.4,0,1.4,0,36],b:[.2,1.45,3.4,0,1.35,0,36]}],()=>BIG('Anyway','HE KEPT IT|*SHUT*',w(35,/shut/)-.2,{cap:220}),SY,{hits:[[w(35,/shut/),'slam'],[w(35,/shut/),'boom']]})]}),
 ch07:(s,w)=>({pre:3.2,tail:.7,mood:[[-3.2,'dark'],[s(0),'sad'],[s(4),'tense'],[s(7),'sad'],[s(11),'drive'],[s(18),'tense'],[s(23),'dark']],shots:[
  TI(7,'THE COLE,|THEN *SEPTEMBER*','ship'),
- M(s(0),{c0:VW.gulf,c1:VW.ade,st:{Yemen:[R,s(0)]},pins:[['ADEN',w(0,/Aden/)-.6]]},()=>CAL('OCT','12','2000',s(0)+.1,{pos:560,sc:.8,y:480})),
+ M(s(0),{c0:VW.gulf,c1:VW.ade,st:{Yemen:[R,s(0)]},pins:[['ADEN',w(0,/Aden/)-.6]]},()=>CAL('OCT','12','2000',s(0)+.1,{pos:1500,sc:.8,y:480})+BIG('Aden harbour','THE *USS|COLE*',s(0)+.7,{cap:170})),
  P(w(0,/refuelled/)-.3,'cole',()=>BIG('USS Cole, Aden harbour','STRUCK WHILE|*REFUELLING*',w(0,/refuelled/),{cap:150}),['ship',{}],boom(w(0,/refuelled/))),
  P(s(1),'colehole',()=>NUM('American sailors killed',17,'39 injured',w(1,/Seventeen/),{red:1,cap:360}),['ship',{ex:.7}],{sh:'c',...pno(w(1,/Seventeen/))}),
  G(s(2),['board',{}],()=>AUD('The attack on the Cole',[['Carried out by al-Qaeda operatives',w(2,/al-Qaeda/),'CONFIRMED'],['Approved by leaders in Afghanistan',w(2,/approval/),'SUPPORTED']],{w:1220,y:210,fs:60}),DS),
