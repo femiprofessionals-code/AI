@@ -31,7 +31,7 @@ Interview with his mother, The Guardian via The Irish Times, 2018 - https://www.
 Bookforum on Steve Coll, The Bin Ladens (Sweden photograph) - https://bookforum.com/inprint/015_02/2485
 FactCheck.org on the CIA claim - https://www.factcheck.org/2013/02/rand-pauls-bin-laden-claim-is-urban-myth/
 
-Reconstruction scenes are labelled on screen and are not real footage. People are shown as silhouettes, not likenesses. Narration uses a synthetic voice. Map data: Natural Earth (public domain).
+Reconstruction scenes are labelled on screen and are not real footage. People are shown as silhouettes, not likenesses, except one real photograph of Muhammad bin Laden (Saudi Binladin Group, public domain in Saudi Arabia, via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Muhammad_bin_Ladin.jpg). Narration uses a synthetic voice. Map data: Natural Earth (public domain).
 
 #DarknetFiles #TrueCrime #History #Documentary #Jeddah
 

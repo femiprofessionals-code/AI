@@ -1,5 +1,5 @@
-import {BIG,CAL,DOC,SIL,NUM,VS,LIST,BEAT,QT,TITLE,MAINT,END,FRAMES,STAMP,TREE,AUD,SRC} from './lib.js';
-const SY='Symbolic illustration',RC='Reconstruction',MP='Map: simplified, modern borders',DC='Illustrative document',SL='Silhouette, not a likeness',DS='Document summary';
+import {BIG,CAL,DOC,SIL,PIC,NUM,VS,LIST,BEAT,QT,TITLE,MAINT,END,FRAMES,STAMP,TREE,AUD,SRC} from './lib.js';
+const PH='Photo: Saudi Binladin Group, public domain',SY='Symbolic illustration',RC='Reconstruction',MP='Map: simplified, modern borders',DC='Illustrative document',SL='Silhouette, not a likeness',DS='Document summary';
 const G=(t,gl,dom,lb=SY,o={})=>({t,gl,dom,lb,...o}),B=(t,bg,dom,lb='',o={})=>({t,bg,dom,lb,...o});
 const R='#7a1f28',GO='#8a6a1f',GR='#1f6a40',BL='#2f4f8a';
 // camera set-ups for the two mosque scenes
@@ -49,12 +49,12 @@ ch00:(s,w)=>({pre:2.0,tail:1.2,mood:[[0,'sad'],[s(6),'dark'],[s(9),'hope'],[s(17
  G(s(39)-.05,['hook',{ball:1,hit:w(39,/destroying/)-s(39)+.1}],()=>BIG('Building, or','*DESTROYING*',w(39,/destroying/),{y:140}),SY,{hits:[[w(39,/destroying/)+.05,'slam'],[w(39,/destroying/)+.05,'boom']]})]}),
 ch01:(s,w)=>({pre:3.2,tail:.7,mood:[[0,'hope'],[s(8),'groove'],[s(11),'hope'],[s(16),'groove'],[s(20),'tense'],[s(23),'dark']],shots:[
  G(-3.2,['labour',{a:[-1.8,1.0,5.6,.3,1.3,0,36],b:[-1.4,1.0,5,.3,1.3,0,36],sh:.2}],()=>TITLE(1,'A LABOURER|BECOMES A|BILLIONAIRE',-3),RC,{hits:[[-2.7,'boom']]}),
- B(s(0),'gold',()=>SIL('MUHAMMAD BIN LADEN','Builder. Father of Osama','civ',s(0))+BIG('His father was','MUHAMMAD|*BIN LADEN*',w(0,/Muhammad/),{cap:150}),SL),
+ B(s(0),'gold',()=>PIC('MUHAMMAD BIN LADEN','Builder. Father of Osama',s(0))+BIG('His father was','MUHAMMAD|*BIN LADEN*',w(0,/Muhammad/),{cap:150}),PH),
  G(s(1),['labour',{}],()=>BIG('He started','NOT *RICH*',w(1,/rich/),{cap:200}),RC),
  MP2(s(2),{c0:[46,20,42,1.08],c1:[44,20,34,1.02],sh:.14,hi:{Yemen:[R,w(2,/Yemen/)]},names:[['YEMEN',w(2,/Yemen/),'g'],['SAUDI ARABIA',w(2,/Saudi/)]],routes:[['HADRAMAUT','JEDDAH',w(2,/came/),1.8]],pins:[['JEDDAH',w(2,/looking/)]]},()=>BIG('From Yemen to Saudi Arabia','LOOKING|FOR *WORK*',w(2,/looking/))),
  G(s(3),['port',{a:[2,1.8,7,0,2.6,-14,38],b:[0,1.7,6,0,2.7,-14,38]}],()=>BIG('Why the beginning matters','THE FAMILY|*MYTH*',w(3,/myth/)),RC),
  G(w(3,/forget/)-.1,['site',{a:[5,1.2,7,1,4,-3,42],b:[4,1.2,6,1,4.4,-3,42]}],()=>BIG('People forget','HOW FAST|IT *ROSE*',w(3,/fast/)),RC),
- G(s(4),['site',{sh:.06}],()=>LIST('Muhammad',[['WORKED HARD',w(4,/worked/)],['TOOK RISKS',w(4,/took/)],['*READ A NEW KINGDOM*',w(4,/understood/),'g']]),RC),
+ G(s(4),['site',{sh:.06,ex:.6}],()=>PIC('MUHAMMAD BIN LADEN','Founder, Saudi Binladin Group',s(4),{r:-2})+LIST('Muhammad',[['WORKED HARD',w(4,/worked/)],['TOOK RISKS',w(4,/took/)],['*READ A NEW KINGDOM*',w(4,/understood/),'g']]),PH),
  MP2(s(5),{c0:SA,c1:[45,23.8,32,1.0],sh:.17,hi:{'Saudi Arabia':[GR,s(5)]}},()=>BIG('Saudi Arabia was','BUILDING|*ITSELF*',w(5,/building/))),
  G(s(6),['site',{a:[-3,1.4,9,1,3.4,-3,42],b:[-2.4,1.4,8,1,3.6,-3,42]}],()=>LIST('The kingdom needed',[['PALACES',w(6,/Palaces/)],['ROADS',w(6,/roads/)],['PORTS',w(6,/ports/)],['*HOLY CITIES*',w(6,/holy/),'g']]),RC),
  G(w(6,/needed/)-.1,['desk',{sh:.14}],()=>BIG('Keep the trust of','THE ROYAL|*FAMILY*',w(6,/royal/)),DC),
@@ -127,7 +127,7 @@ ch03:(s,w)=>({pre:3.2,tail:.7,mood:[[0,'groove'],[s(5),'pulse'],[s(12),'hope'],[
  G(s(16),['place',{sh:.1}],()=>BIG('Then came','THE *LOSS*',w(16,/loss/),{cap:200}),SY,pno(w(16,/loss/))),
  B(s(17),'dark',()=>CAL('SEPTEMBER','3','1967',s(17)+.1)+BIG('Osama was about ten','*1967*',w(17,/1967/),{cap:300}),'Date card',boom(w(17,/1967/))),
  G(w(17,/father/)-.2,['plane',{}],()=>BIG('His father Muhammad','DIED IN A|*PLANE CRASH*',w(17,/died/)),SY),
- G(s(18),['mecca',{...M1,ex:.7}],()=>LIST('Gone in a single accident',[['THE BUILDER',w(18,/builder/)],['THE BILLIONAIRE',w(18,/billionaire/)],['TRUSTED BY KINGS',w(18,/trusted/)]]),RC),
+ G(s(18),['mecca',{...M1,ex:.7}],()=>PIC('MUHAMMAD BIN LADEN','Died in 1967',s(18))+LIST('Gone in a single accident',[['THE BUILDER',w(18,/builder/)],['THE BILLIONAIRE',w(18,/billionaire/)],['TRUSTED BY KINGS',w(18,/trusted/)]]),PH),
  G(w(18,/single/)-.1,['plane',{gone:1}],()=>BIG('','GONE',w(18,/gone/),{side:'c',y:300}),SY,{sh:0,...pno(w(18,/single/))}),
  G(s(19),['house',{a:[-5,1.5,7,0,2.2,-8,36],b:[-4.2,1.5,6.2,0,2.3,-8,36],ex:.7}],()=>BIG('A ten-year-old boy','ALREADY SEEN|A *DIVORCE*',w(19,/divorce/)-.5),RC),
  G(w(19,/closed/)-.3,['door1',{shut:1,at:.3,dur:1.8,sh:.14}],()=>BIG('A door that','COULD NEVER|*REOPEN*',w(19,/never/)),SY,{hits:[[w(19,/closed/)+1.6,'boom']]}),

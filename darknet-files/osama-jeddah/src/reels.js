@@ -1,5 +1,5 @@
-import {BIG,CAL,DOC,SIL,NUM,VS,LIST,BEAT,END,TREE,STAMP} from './lib.js';
-const SY='Symbolic illustration',RC='Reconstruction',MP='Map: simplified, modern borders',SL='Silhouette, not a likeness',DC='Illustrative document';
+import {BIG,CAL,DOC,SIL,PIC,NUM,VS,LIST,BEAT,END,TREE,STAMP} from './lib.js';
+const PH='Photo: Saudi Binladin Group, public domain',SY='Symbolic illustration',RC='Reconstruction',MP='Map: simplified, modern borders',SL='Silhouette, not a likeness',DC='Illustrative document';
 const G=(t,gl,dom,lb=SY,o={})=>({t,gl,dom,lb,...o}),B=(t,bg,dom,lb='',o={})=>({t,bg,dom,lb,...o});
 const slam=t=>({hits:[[t,'slam']]});const R='#7a1f28',GR='#1f6a40';
 const MA={a:[-2,2.2,15,0,9.6,-16,52],b:[-1,2.1,12,0,10,-16,52]},MB={a:[6,11,4,8,18.5,-23,44],b:[4,11,1,8,19,-23,44]},MC={a:[-3,1.6,6,1,10,-18,44],b:[-2,1.6,4,1,10.6,-18,44]};
@@ -28,7 +28,7 @@ reel2:(s,w)=>({pre:.35,tail:2.4,mood:[[0,'tense'],[s(2),'groove'],[s(5),'hope'],
  G(s(1),['desk',{a:[.5,1.9,2.2,.6,.02,.1,36],b:[.6,1.6,1.8,.65,.02,.15,36]}],()=>BIG('The son inherited','THE MONEY|AND THE *NAME*',w(1,/money/)),DC),
  G(w(1,/spent/)-.1,['hook',{ball:1,hit:w(1,/violence/)-w(1,/spent/)+.1,a:[.4,1.5,7.6,.8,1.9,0,36],b:[.6,1.45,6.6,.9,1.9,0,36]}],()=>BIG('And spent both','ON *VIOLENCE*',w(1,/violence/)),SY,{hits:[[w(1,/violence/),'slam'],[w(1,/violence/),'boom']]}),
  G(s(2),['site',{a:[-3,1.5,9,1,3.8,-3,46],b:[-2,1.5,8,1,4,-3,46]}],()=>LIST('A kingdom building itself',[['PALACES',w(3,/Palaces/)],['ROADS',w(3,/roads/)],['PORTS',w(3,/ports/)],['*HOLY CITIES*',w(3,/holy/),'g']],{at:s(2)+.2}),RC),
- B(s(4),'dark',()=>BIG('Muhammad bin Laden','THE KING’S|*BUILDER*',w(4,/builder/))+DOC('Royal contract',[3,['Work awarded: Binladin',w(4,/builder/)],5],s(4),{stamp:'AWARDED',stampAt:w(4,/trusted/),rs:.84,ry:1210,sy:560}),DC,{hits:[[w(4,/trusted/),'stamp']]}),
+ B(s(4),'dark',()=>BIG('Muhammad bin Laden','THE KING’S|*BUILDER*',w(4,/builder/),{cap:185})+PIC('MUHAMMAD BIN LADEN','Father of Osama',s(4)-.1,{rs:.86,ry:1150}),PH,{hits:[[w(4,/trusted/),'piano']]}),
  G(s(5),['labour',{a:[-1.4,1,5,.2,1.2,0,36],b:[-1.1,1,4.4,.2,1.2,0,36]}],()=>BIG('The son would never know','THAT *HUNGER*',w(5,/hunger/)),RC),
  G(s(6),['house',{a:[-1.6,1.7,8,0,2.7,-8,40],b:[-1,1.6,6.8,0,2.8,-8,40]}],()=>LIST('He would know',[['HOUSES',w(6,/houses/)],['CARS',w(6,/cars/)],['SERVANTS',w(6,/servants/)],['TRAVEL',w(6,/travel/)]]),RC),
  G(s(7),['class',{a:[-1,1.7,4.6,.1,.75,-.4,34],b:[-.5,1.45,3.7,.1,.78,-.4,34]}],()=>LIST('Some heirs',[['BUILD HOSPITALS',w(7,/build/),'g'],['FUND SCHOOLS',w(8,/fund/),'g']])),
@@ -57,7 +57,7 @@ reel4:(s,w)=>({pre:.35,tail:2.4,mood:[[0,'sad'],[s(4),'dark'],[s(9),'sad'],[s(12
  B(s(1),'dark',()=>BIG('He was about ten','*1967*',s(1))+CAL('SEPTEMBER','3','1967',s(1)-.2,{rs:.95,ry:1100}),'Date card'),
  G(s(2),['place',{a:[.5,1.6,3,.05,.9,-.35,36],b:[.3,1.45,2.6,.05,.9,-.35,36]}],()=>BIG('Losing a father','GRIEF IS|*REAL*',w(2,/Grief/)),SY,{hits:[[w(2,/real/),'piano']]}),
  G(s(3),['candles',{}],()=>BIG('For the grief of thousands','IT IS NO|*EXCUSE*',w(3,/never/))),
- G(s(4),['mecca',{...MA,ex:.8}],()=>LIST('Gone in one accident',[['THE BUILDER',w(4,/builder/)],['TRUSTED BY KINGS',w(4,/trusted/)]]),RC),
+ B(s(4),'dark',()=>PIC('MUHAMMAD BIN LADEN','Died in 1967',s(4)-.1,{rs:.9,ry:1110})+LIST('Gone in one accident',[['THE BUILDER',w(4,/builder/)],['TRUSTED BY KINGS',w(4,/trusted/)]]),PH),
  G(w(4,/gone/)-.1,['plane',{gone:1,a:[1,-.9,8.6,.2,1.1,0,40],b:[.6,-.7,8.2,.2,1.2,0,40]}],()=>BIG('In a single accident','*GONE*',w(4,/gone/))),
  G(s(5),['site',{a:[-3,1.5,9,1,3.8,-3,46],b:[-2,1.5,8,1,4,-3,46]}],()=>LIST('What continued',[['THE COMPANY',w(5,/company/)],['THE MONEY',w(6,/money/),'g']]),RC),
  G(s(7),['money',{a:[.5,1.3,3.1,.1,.38,-.1,36],b:[.3,1.15,2.7,.12,.4,-.1,36]}],()=>BIG('The boy was left','RICH AND|*FATHERLESS*',w(7,/rich/))),
