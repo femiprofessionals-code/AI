@@ -1,0 +1,13 @@
+node_modules/
+tts/
+data/
+build/
+out/
+vo/
+__pycache__/
+*.log
+deliver/*.mp4
+deliver/*.png
+node_modules
+tts
+data
