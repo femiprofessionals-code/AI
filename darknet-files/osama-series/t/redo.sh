@@ -8,4 +8,4 @@ for a in sys.argv[1:]:
         if os.path.exists(p):os.remove(p);k+=1
     v=f'out/{n}.v.mp4';os.path.exists(v) and os.remove(v);print(a,k,'frames to redraw')
 P
-N=$(printf '%s\n' "$@" | cut -d: -f1 | sort -u); for k in 0 1;do node ../t/shot.mjs r $k 2 $N & done;wait; [ -n "$NOENC" ] || for n in $N;do bash ../t/enc.sh $(basename $PWD) $n;done
+N=$(printf '%s\n' "$@" | cut -d: -f1 | sort -u); for k in 0 1 2 3;do node ../t/shot.mjs r $k 4 $N & done;wait; [ -n "$NOENC" ] || for n in $N;do bash ../t/enc.sh $(basename $PWD) $n;done

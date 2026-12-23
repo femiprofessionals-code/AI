@@ -20,4 +20,5 @@ seek:T=>{const n=T-PRE;let i=S.findIndex((q,j)=>n<q.e-1e-6);if(i<0)i=S.length-1;
  const fi=q.fx=='flash'?`<div class=fx style="background:#fff;opacity:${.75*Math.pow(1-G.clamp(l/.28),2)}"></div>`:`<div class=fx style="background:#000;opacity:${(i==0?(reel?0:1):.55)*(1-G.clamp(l/(i==0?.8:.22)))}"></div>`;
  const fo=i==S.length-1?`<div class=fx style="background:#000;opacity:${G.clamp((T-(END-(reel?.25:.5)))/(reel?.25:.5))}"></div>`:'';
  ui.innerHTML=(q.gl?`${q.sh===0?'':`<div class="shl ${q.sh||''}"></div>`}<div class=vg></div>`:'')+(q.ph?PH(q.ph,l,d):'')+(q.bg?`<div class="bg ${q.bg}"></div>`:'')+map+(q.dom?q.dom(l,d):'')+`<div class=hd>DARKNET <b>FILES</b></div>`+(q.lb?`<div class=lb>${q.lb}</div>`:'')+cap+fi+fo;const im=[...ui.querySelectorAll('img')];if(im.length)return Promise.all(im.map(x=>x.decode())).then(()=>1)}};
+window.F.maps=()=>S.map((q,i)=>q.gl&&q.gl[0]=='map'&&[q.gl[1].c0,q.gl[1].c1].some(c=>c[0]>60&&c[2]<=17)?i:-1).filter(i=>i>=0);
 window.F.still=(nm,o,l,e)=>{G.setPortrait(false);G.size(1920,1080);G.draw(nm,l,e,o||{});gl.style.display='block';gl.style.opacity=1;ui.innerHTML='';return 1};window.READY=1;
