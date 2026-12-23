@@ -24,10 +24,27 @@
 "op": "50% 20%",
 "w": 223
 },
+"bashir2": {
+"cr": "Photo: US Navy, public domain",
+"op": "50% 25%",
+"w": 1280
+},
 "fahd": {
 "cr": "Photo: Public domain, via Wikimedia Commons",
 "op": "50% 15%",
 "w": 632
+},
+"bushfahd": {
+"cr": "Photo: George Bush Presidential Library, public domain",
+"op": "50% 35%",
+"face": 0,
+"w": 500
+},
+"reagan": {
+"cr": "Photo: White House, public domain",
+"op": "50% 35%",
+"face": 0,
+"w": 1280
 },
 "wtc93": {
 "cr": "Photo: Bureau of ATF, public domain",
@@ -58,6 +75,12 @@
 "op": "50% 55%",
 "face": 0,
 "w": 900
+},
+"colehole": {
+"cr": "Photo: US Navy, public domain",
+"op": "50% 55%",
+"face": 0,
+"w": 1280
 },
 "nairobi2": {
 "cr": "Photo: US government, public domain",
@@ -94,6 +117,12 @@
 "op": "50% 50%",
 "face": 0,
 "w": 816
+},
+"tora": {
+"cr": "Photo: Jnordmar, public domain",
+"op": "50% 50%",
+"face": 0,
+"w": 1280
 },
 "rawa": {
 "cr": "Photo: RAWA, CC BY 3.0",

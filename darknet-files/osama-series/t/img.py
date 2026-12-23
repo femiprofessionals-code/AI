@@ -11,6 +11,7 @@ C={ # key:(credit, licence, object-position, usable as portrait, commons file, w
 'hamza':('NJ Homeland Security, public domain','Public domain','50% 20%',1,'Hamza bin Laden.png','Hamza bin Laden'),
 'turabi82':('Public domain, via Wikimedia Commons','Public domain','70% 20%',0,'Nimieri and Turabi 1982.jpg','Nimeiri and al-Turabi, 1982'),
 'bashir':('Public domain, via Wikimedia Commons','Public domain','50% 15%',1,'Omar al-Bashir 1989.jpg','Omar al-Bashir, 1989'),
+'bashir2':('US Navy, public domain','Public domain','50% 25%',1,'Omar al-Bashir, 12th AU Summit, 090131-N-0506A-347.jpg','Omar al-Bashir, 2009'),
 'yousef':('Public domain, via Wikimedia Commons','Public domain','50% 20%',1,'Ramzi Yousef.jpg','Ramzi Yousef'),
 'fahd':('Public domain, via Wikimedia Commons','Public domain','50% 15%',1,'Fahd of Saudi Arabia Portrait.jpg','King Fahd'),
 'bushfahd':('George Bush Presidential Library, public domain','Public domain','50% 35%',0,'President George H. W. Bush meets with Saudi Arabian King Fahd in Riyadh, Saudi Arabia.jpg','President Bush and King Fahd'),
@@ -34,14 +35,14 @@ C={ # key:(credit, licence, object-position, usable as portrait, commons file, w
 'sov3':('Public domain, via Wikimedia Commons','Public domain','50% 55%',0,'T-62 withdraws from Afghanistan.JPEG','Soviet tank leaving Afghanistan'),
 'palace':('Mikhail Evstafiev, CC BY-SA 3.0','CC BY-SA 3.0','50% 40%',0,'Evstafiev-40th army HQ-Amin-palace-Kabul.jpg','Amin palace, Kabul'),
 'jaji':('Erwin Lux, CC BY-SA 3.0','CC BY-SA 3.0','50% 50%',0,'August 1984 - captured field guns in Jaji, Paktia.jpg','Jaji, Paktia, 1984'),
-'muj1':('Erwin Lux, CC BY-SA 4.0','','50% 50%',0,'Mujahideen prayer in Shultan Valley Kunar, 1987.jpg','Afghan mujahideen, 1987'),
-'muj2':('Erwin Lux, CC BY-SA 3.0','','50% 50%',0,'August 1985 Muja.jpg','Afghan mujahideen, 1985'),
+'muj1':('Erwin Lux, CC BY-SA 3.0','CC BY-SA 3.0','50% 50%',0,'Mujahideen prayer in Shultan Valley Kunar, 1987.jpg','Afghan mujahideen, 1987'),
+'muj2':('Erwin Lux, CC BY-SA 3.0','CC BY-SA 3.0','50% 50%',0,'August 1985 Muja.jpg','Afghan mujahideen, 1985'),
 'khyber2':('','','50% 50%',0,'On the Khyber Road.jpg','Khyber road'),
 'kabul':('Vadim Chuprina, CC BY-SA 4.0','CC BY-SA 4.0','50% 60%',0,'Вадим Чуприна-Кабул VADIM CHUPRINA © Kabul 09.jpg','Kabul'),
-'khart':('','','50% 55%',0,'Khartoum, 1986 - panoramio (11).jpg','Khartoum, 1986'),
-'tora':('','','50% 50%',0,'Tora bora.jpg','Tora Bora'),
+'khart':('ekstijn, CC BY-SA 3.0','CC BY-SA 3.0','50% 55%',0,'Khartoum, 1986 - panoramio (11).jpg','Khartoum, 1986'),
+'tora':('Jnordmar, public domain','Public domain','50% 50%',0,'Tora bora.jpg','Tora Bora'),
 'rawa':('RAWA, CC BY 3.0','CC BY 3.0','50% 35%',0,'RAWA protest rally against Taliban in Peshawar April28-1998.jpg','Afghan women protest the Taliban, Peshawar 1998'),
-'pool':('','','50% 55%',0,'World Trade Center South Tower 9 11 Memorial Pool -- New York (NY) April 2016 (26575952521).jpg','9/11 Memorial, New York'),
+'pool':('Ron Cogswell, CC BY 2.0','CC BY 2.0','50% 55%',0,'World Trade Center South Tower 9 11 Memorial Pool -- New York (NY) April 2016 (26575952521).jpg','9/11 Memorial, New York'),
 }
 I={};R=[]
 for k,(cr,li,op,fc,fn,wh) in C.items():

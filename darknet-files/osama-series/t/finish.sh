@@ -13,3 +13,6 @@ for c in sys.argv[1:]:
 wavfile.write('out/full.wav',sr,np.concatenate(o));open('out/chapters.txt','w').write('\n'.join(L)+'\n');print('\n'.join(L),t)
 P
 ffmpeg -nostats -v error -y -f concat -i out/v.txt -i out/full.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 224k -movflags +faststart "deliver/$T-Full-Video.mp4" && ls -la deliver
+E=$(basename $PWD); i=0
+for r in $(cd ..; python3 t/upload.py $E names);do i=$((i+1)); ffmpeg -nostats -v error -y -i out/reel$i.v.mp4 -i out/reel$i.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 224k -shortest -movflags +faststart deliver/Reel-$i-$r.mp4;done
+(cd ..; python3 t/upload.py $E); for f in deliver/Thumbnail-?.png;do [ -f "$f" ] && ffmpeg -v error -y -i $f -vf scale=1280:-1:flags=lanczos -q:v 2 ${f%.png}.jpg;done; ls -la deliver
