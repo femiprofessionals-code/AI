@@ -23,7 +23,7 @@ def X(t):
     for k,v in list(P.items()):
         f=re.search(r'\.\./img/(\w+)\.jpg',v)
         if f and not os.path.exists('img/'+f[1]+'.jpg'):P[k]=M[k]
-    t=re.sub(r'\b[A-Z][A-Z0-9]{2,6}\b(?=\s|$)',lambda m:P.get(m[0],m[0]),t,flags=re.M)
+    t='\n'.join(re.sub(r'(?<!\S)[A-Z][A-Z0-9]{2,6}(?!\S)',lambda m:P.get(m[0],m[0]),l) if '{' not in l else ' '.join(P.get(w,w) for w in re.findall(r'\w+\{.*?\}(?=\s|$)|\S+',l)) for l in t.split('\n'))
     def cr(m):
         c=C.get(m[1],{});a=c.get('author','').split(' (')[0][:44];l=c.get('lic','');return (a+', ' if a else '')+l+', Wikimedia Commons'
     return re.sub(r'@(\w+)',cr,t)
