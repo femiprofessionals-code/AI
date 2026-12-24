@@ -1,11 +1,12 @@
-THEY SHOULD BE HERE THIS CHRISTMAS (version 3 - asks viewers if they want the memorial)
-Darknet Files - vertical short
+THEY SHOULD BE HERE THIS CHRISTMAS (version 5 - asks viewers if they want the memorial)
+Darknet Files - vertical short, 70 seconds
 
 TITLE
 They Should Be Here This Christmas
 
 CAPTION
 Look at that chair. Somebody should be sitting there this Christmas.
+Somewhere, a mother still cooks too much food. Somebody still waits by the window.
 
 Should we make a one-hour memorial on Darknet Files? No blood. No show. Just their names.
 
@@ -30,14 +31,11 @@ SOURCES (paste under the caption or in the first reply)
 PICTURE CREDITS (keep in the description - the photo licence requires it)
 Photos, all CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/), cropped and color graded (a brand name was removed from the toy):
 - Chair with toy train: "Äpplet" by Frugan https://www.flickr.com/photos/frugan/2770628528
-- Table and chair: "tea things" by uemura https://www.flickr.com/photos/ueblog/8603740629
 - "Nigerian village" by Melvin "Buddy" Baker https://www.flickr.com/photos/i_level_news/4667530249
-- "abuja storm at night" by Jeff Attaway https://www.flickr.com/photos/attawayjl/3329122246
 - "Qila Sheikhupura" by Guilhem Vellut https://www.flickr.com/photos/o_0/15298658448
-- "Northen Pakistan (82)" by Farhan Chawla https://www.flickr.com/photos/farhan/4320192380
-- "Ghana National Theatre, Accra" by Hampus https://www.flickr.com/photos/gobzoro/16094056450
-- "Classroom" by Tony Austin https://www.flickr.com/photos/tonyaustin/1251809592
 Video clips: Mixkit (Stock Video Free License).
+Music: original score, played with the MuseScore General sound library (MIT licence).
+Narration: synthetic voice. Switch on the platform's AI-content label if it asks about synthetic voices.
 
 NOTE
 People in the clips are stock footage. They are not victims and nobody in them is presented as one.

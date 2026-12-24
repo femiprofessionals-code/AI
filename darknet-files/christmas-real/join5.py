@@ -3,7 +3,17 @@ import json,re,sys,numpy as np,soundfile as sf
 P=json.load(open('say5.json'));J=json.load(open('build/judge.json'));SR=24000
 PICK=json.load(open('pick5.json'))            # passage -> take
 # silence after every sentence, in seconds
-G=[[1.0,.55,.38,.38,.75],[1.1],[.65,1.15],[.55,.55,.95],[.55,.75],[.5,.5,.75,1.2],[.7,.6,.55,.38,.38,.95],[.6,.6,1.1],[.85,0]]
+G=[[1.0,.55,.38,.38,.75],[1.1],[.65,1.15],[.55,.55,.95],[.55,.75],[.85,.8,.9,1.2],[.7,.6,.55,.38,.38,.95],[.6,.6,1.1],[.85,0]]
+import subprocess
+def syl(x):
+    n=0
+    for w in re.findall(r"[a-z']+",x.lower()):
+        c=len(re.findall('[aeiouy]+',w));c-=w.endswith('e') and not w.endswith('le') and c>1;n+=max(1,c)
+    return n
+def ease(y,f):  # gentle, pitch-true: never more than about a tenth
+    if abs(f-1)<.02:return y
+    r=subprocess.run(['ffmpeg','-v','error','-f','f32le','-ar',str(SR),'-ac','1','-i','-','-af',f'rubberband=tempo={f}:formant=preserved:pitchq=quality:transients=smooth:window=long','-f','f32le','-ar',str(SR),'-'],input=y.astype(np.float32).tobytes(),capture_output=True,check=True).stdout
+    return np.frombuffer(r,np.float32).astype(float)
 raw=[];med=[]
 for p in range(len(P)):
     x,_=sf.read(f"build/tk/{PICK[str(p)]}.wav");raw.append(x);v=x[np.abs(x)>.02];med.append(np.sqrt((v**2).mean()))
@@ -28,8 +38,9 @@ for p,x in enumerate(raw):
     for n,(a,b) in enumerate(idx):
         y=x[cuts[n]:cuts[n+1]].copy();e=env[cuts[n]:cuts[n+1]];q=np.where(e>.0045)[0];s0=max(0,q[0]-700);s1=min(len(y),q[-1]+2600);y=y[s0:s1]
         y[:300]*=np.linspace(0,1,300);y[-1800:]*=np.linspace(1,0,1800)**1.5
-        off=t-(cuts[n]+s0)/SR;S.append([round(t+.03,3),round(t+len(y)/SR-.1,3),ss[n]])
-        W+=[[r[0],len(S)-1,round(max(t,r[1]+off),3),round(r[2]+off,3)] for r in w[a:b]]
-        g=G[p][n];out+=[y,np.zeros(int(g*SR))];t+=len(y)/SR+int(g*SR)/SR
+        r0=syl(ss[n])/(len(y)/SR-.13);f=float(np.clip((4.7/r0)**.65,.87,1.05)) if len(ss[n].split())>3 else 1;L0=len(y);y=ease(y,f);k0=len(y)/L0
+        S.append([round(t+.03,3),round(t+len(y)/SR-.1,3),ss[n]])
+        o0=(cuts[n]+s0)/SR;W+=[[r[0],len(S)-1,round(max(t,t+(r[1]-o0)*k0),3),round(t+(r[2]-o0)*k0,3)] for r in w[a:b]]
+        g=G[p][n]*.78;out+=[y,np.zeros(int(g*SR))];t+=len(y)/SR+int(g*SR)/SR
 y=np.concatenate(out);sf.write('build/v5.wav',y/np.abs(y).max()*.9,SR);json.dump(dict(end=t,s=S,w=W),open('build/w5.json','w'),indent=0)
 print('TOTAL',round(t,2));[print(i,*s) for i,s in enumerate(S)]

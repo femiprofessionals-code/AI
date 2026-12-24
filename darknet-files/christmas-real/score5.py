@@ -3,7 +3,7 @@ import json,subprocess,numpy as np,mido
 from scipy.io import wavfile
 from scipy.signal import butter,sosfilt,fftconvolve
 from scipy.ndimage import maximum_filter1d,uniform_filter1d
-SR=48000;D=json.load(open('build/w5.json'));PRE=0;TAIL=4.6;E=round((D['end']+PRE+TAIL)*24)/24;N=round(E*SR)
+SR=48000;D=json.load(open('build/w5.json'));PRE=0;TAIL=3.9;E=round((D['end']+PRE+TAIL)*24)/24;N=round(E*SR)
 s=lambda i:D['s'][i][0]+PRE;e=lambda i:D['s'][i][1]+PRE
 LIGHT=e(27)+.55
 SF='/usr/share/sounds/sf3/MuseScore_General_Full.sf3'
@@ -88,7 +88,8 @@ raw=subprocess.run(['ffmpeg','-v','error','-i','build/v5.wav','-af','highpass=70
 v=np.frombuffer(raw,np.float32).astype(float);V=np.zeros(N);n=min(N,len(v));V[:n]=v[:n];room=fftconvolve(V,ir[:int(.9*SR)].mean(1))[:N]
 sp=fftconvolve(np.abs(V),np.ones(9600)/9600,'same');ac=sp>.12*sp.max();k=.12/np.sqrt((V[ac]**2).mean());V=V*k+room*k*.05
 duck=uniform_filter1d(1-.52*np.clip(sp/(.35*sp.max()),0,1),12000)
-mus*=.135/np.sqrt((mus[int(s(17)*SR):int(s(26)*SR)]**2).mean());mus*=np.clip((E-np.arange(N)/SR)/1.0,0,1)[:,None]
+mus*=.135/np.sqrt((mus[int(s(17)*SR):int(s(26)*SR)]**2).mean());lev=[(0,11),(s(5),9),(s(6),5.5),(s(8),7.5),(s(11),8),(s(12),5),(s(13)-.3,1),(s(16),2.5),(s(17),2),(s(20),1),(s(23),.5),(s(26)-.3,0),(s(26)+.1,7),(LIGHT-.1,6),(LIGHT+.1,-1.6),(E,-1.6)]
+mus*=10**(np.interp(np.arange(N)/SR,*zip(*lev))/20)[:,None];mus*=np.clip((E-np.arange(N)/SR)/1.2,0,1)[:,None]
 mx=mus*duck[:,None]+V[:,None];c=10**(-1.8/20);g=c/np.maximum(maximum_filter1d(np.abs(mx).max(1),481),c);mx*=uniform_filter1d(g,481)[:,None]
 wavfile.write('out/mix5.wav',SR,(np.clip(mx,-c,c)*32767).astype(np.int16));json.dump(dict(E=E,f=LIGHT),open('build/time.json','w'))
 r=lambda x,a,b:round(20*np.log10(np.sqrt((x[int(a*SR):int(b*SR)]**2).mean())+1e-9),1)
