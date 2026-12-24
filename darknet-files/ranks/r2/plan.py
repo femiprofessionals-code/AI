@@ -255,14 +255,13 @@ R([(0,'dread'),(4,'drive'),(8,'resolve')],'''
 1 221
 2 4547 4181
 3 mesh{}
-4 mesh{"b":1}
-5 grid{"fake":1,"still":1}
-6 word{"t":"Procedure is proof","z":13}
-7 4607
-8 307
+4 grid{"fake":1,"still":1}
+5 4547 4607
+6 mesh{"b":1}
+7 word{"t":"Procedure is proof","z":13}
+8 1711
 9 2968
-10 1711
-11 269
+10 269
 '''),
 R([(0,'drive'),(4,'dread'),(7,'resolve')],'''
 0 transfers{}

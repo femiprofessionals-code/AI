@@ -56,7 +56,7 @@ PLAN=X('''
 49 bins{}
 50 11
 51 4738
-52 cols{"t":"The crew, and their ages in April 2015","x":[["Brian Reader","76",""],["Kenny Collins","in his 70s",""],["Terry Perkins","66, then 67",""],["Daniel Jones","in his 60s",""]],"k":0.5}
+52 cols{"t":"The crew, and their ages in April 2015","x":[["Brian Reader","76",""],["Kenny Collins","70s",""],["Terry Perkins","66",""],["Daniel Jones","60s",""]],"k":0.5}
 53 4079
 54 2861 2862
 55 4738
@@ -96,7 +96,7 @@ PLAN=X('''
 90 3922
 91 shaft{} holes{}
 92 holes{}
-93 777
+93 holes{"t":" "}
 94 3978
 95 2248
 96 5886
@@ -141,7 +141,7 @@ PLAN=X('''
 135 court{}
 136 4738 court{}
 137 4240
-138 777 clock{"a":1200,"b":1441,"k":"Saturday 4 April, into Sunday","u":"THEY COME BACK"}
+138 holes{"t":" "} clock{"a":1200,"b":1441,"k":"Saturday 4 April, into Sunday","u":"THEY COME BACK"}
 139 holes{}
 140 holes{}
 141 boxes{"v":73}
@@ -274,12 +274,12 @@ R([(0,'trap'),(4,'dread'),(7,'sad')],'''
 R([(0,'drive'),(2,'trap'),(5,'drive')],'''
 0 holes{}
 1 boxes{"v":1,"h":1}
-2 word{"t":"It would not move","z":15} 777
+2 word{"t":"It would not move","z":15} 2248
 3 clock{"a":480,"b":485,"k":"Good Friday","u":"THEY LEAVE"}
 4 924 word{"t":"The job is over","k":"Brian Reader, 76","z":14}
 5 bins{} holes{} boxes{"v":73}
 6 3922
-7 777 shaft{}
+7 holes{"t":" "} shaft{}
 '''),
 R([(0,'dread'),(3,'sad'),(8,'lonely')],'''
 0 word{"k":"The guess","t":"£200 million","z":15}

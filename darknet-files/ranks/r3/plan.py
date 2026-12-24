@@ -54,12 +54,12 @@ PLAN='''
 49 4360 | k:Diezani Alison-Madueke / Minister of Petroleum Resources, 2010 to 2015
 50 word{"k":"OPEC, 2014 to 2015","t":"The first woman to preside","z":11}
 51 4359 4360
-52 4360
+52 4362
 53 5024
 54 8737 1808
 55 4168
 56 4359
-57 4360
+57 4362
 58 4835 241
 59 4360
 60 39854
@@ -99,7 +99,7 @@ PLAN='''
 94 4265 4169
 95 tally{"t":"What the jury decided","k":0.7} 4168
 96 word{"t":"Not guilty","k":"Both co-defendants","z":17}
-97 4360
+97 4362
 98 4240
 99 4835
 100 cols{"t":"Separate proceedings","x":[["CRIMINAL TRIAL","Against a person","Beyond reasonable doubt","#2fbf7a"],["CIVIL FORFEITURE","Against property","Often a lower standard"]],"k":1.1}
@@ -169,7 +169,7 @@ PLAN='''
 167 4359
 168 word{"t":"Not convinced beyond reasonable doubt","z":10}
 169 4079
-170 1514 4360
+170 1514 4362
 171 4835 4168 4240
 172 count{"v":6,"u":"COUNTS","k":"One number","n":"","d":0.8}
 173 word{"t":"All not guilty","z":16}

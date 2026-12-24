@@ -64,11 +64,7 @@ PLAN=X('''
 56 word{"k":"June 2009","t":"A new Central Bank governor","n":"Sanusi Lamido Sanusi","z":12}
 57 4533
 58 word{"k":"Friday","t":"14 August 2009","z":16} 4835
-59 cols{"t":"Removed in one day","x":[["Oceanic Bank","Cecilia Ibru",""]],"k":0.2}
-60 cols{"t":"Removed in one day","x":[["Intercontinental Bank","Erastus Akingbola",""]],"k":0.2}
-61 cols{"t":"Removed in one day","x":[["Union Bank","Bartholomew Ebong",""]],"k":0.2}
-62 cols{"t":"Removed in one day","x":[["Afribank","Sebastian Adigwe",""]],"k":0.2}
-63 cols{"t":"Removed in one day","x":[["Finbank","Okey Nwosu",""]],"k":0.2}
+59 list{"t":"Removed on 14 August 2009","x":["Cecilia Ibru, Oceanic Bank","Erastus Akingbola, Intercontinental","Bartholomew Ebong, Union Bank","Sebastian Adigwe, Afribank","Okey Nwosu, Finbank"],"b":"■","n":"","k":2.3}
 64 count{"v":400,"pre":"₦","u":"BILLION","k":"Emergency capital, about","n":"For the five banks","d":1.2} 18299
 65 word{"k":"October 2009","t":"Three more removed","z":13}
 66 count{"v":620,"pre":"₦","u":"BILLION","k":"Total liquidity support","n":"","d":1.2} 4807 4169
@@ -146,10 +142,10 @@ PLAN=X('''
 138 4738 price{} 4701
 139 word{"t":"Then came the hospital","z":13}
 140 count{"v":6,"u":"MONTHS","k":"Served where?","n":"","d":0.6}
-141 doc{"k":"AS REPORTED BY NEWS OUTLETS","t":"The judge's order","x":["Taken to Reddington Hospital, Victoria Island"],"hl":[0]} 3109
-142 3109
+141 doc{"k":"AS REPORTED BY NEWS OUTLETS","t":"The judge's order","x":["Taken to Reddington Hospital, Victoria Island"],"hl":[0]} 4779
+142 4745
 143 court{}
-144 doc{"k":"LAGOS BUSINESS SCHOOL SUMMARY","t":"The jail term","x":["Spent in hospital until she was released"],"hl":[0]} 3109
+144 doc{"k":"LAGOS BUSINESS SCHOOL SUMMARY","t":"The jail term","x":["Spent in hospital until she was released"],"hl":[0]} 4779
 145 4196
 146 word{"t":"As reported","z":17}
 147 5294
@@ -233,7 +229,7 @@ PLAN=X('''
 225 bank{"q":12}
 226 5024 18299 4738
 ''')
-PLAN=PLAN.replace('flow7{}','flow{"x":[["94 PROPERTIES","Nigeria, Dubai, United States",""],["AMCON","The bad bank takes them",""],["OCEANIC","Money to rebuild the bank",""],["THE PUBLIC","Support to be repaid",""]]}').replace('flow8{}','flow{"x":[["BAD LOANS","Bought from rescued banks",""],["AMCON","Pays with government-guaranteed bonds",""],["RECOVERY","Tries to collect what it can",""]]}')
+PLAN=PLAN.replace('flow7{}','flow{"t":"Where it went","x":[["94 PROPERTIES","Nigeria, Dubai, United States",""],["AMCON","The bad bank takes them",""],["OCEANIC","Money to rebuild the bank",""],["THE PUBLIC","Support to be repaid",""]]}').replace('flow8{}','flow{"t":"How AMCON works","x":[["BAD LOANS","Bought from rescued banks",""],["AMCON","Pays with government-guaranteed bonds",""],["RECOVERY","Tries to collect what it can",""]]}')
 R=lambda mood,plan:dict(mood=mood,plan=X(plan))
 REEL=[
 R([(0,'drive'),(3,'dread'),(6,'resolve')],'''
@@ -268,9 +264,9 @@ R([(0,'trap'),(3,'dread'),(6,'drive')],'''
 '''),
 R([(0,'dread'),(2,'quiet'),(4,'sad')],'''
 0 count{"v":6,"u":"MONTHS","k":"The sentence","n":"","d":0.5}
-1 doc{"k":"AS REPORTED","t":"The judge's order","x":["Reddington Hospital, Victoria Island"],"hl":[0]} 3109
+1 doc{"k":"AS REPORTED","t":"The judge's order","x":["Reddington Hospital, Victoria Island"],"hl":[0]} 4779
 2 4547
-3 doc{"k":"LAGOS BUSINESS SCHOOL SUMMARY","t":"The jail term","x":["Spent in hospital"],"hl":[0]} 3109
+3 doc{"k":"LAGOS BUSINESS SCHOOL SUMMARY","t":"The jail term","x":["Spent in hospital"],"hl":[0]} 4779
 4 5294
 5 4738 4331
 '''),

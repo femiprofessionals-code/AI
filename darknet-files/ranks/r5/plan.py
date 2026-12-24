@@ -17,7 +17,7 @@ PLAN=X('''
 7 @EA
 8 2681
 9 word{"t":"It was not a backdrop","z":13}
-10 41718 3438
+10 3059 3438
 11 @YE ship{"t":"USS COLE, 12 OCTOBER 2000"}
 12 dots{"v":17,"t":"sailors killed"}
 13 3453
@@ -52,7 +52,7 @@ PLAN=X('''
 44 pattern{"t":"HE HAD DONE IT BEFORE"}
 45 word{"t":"That was the problem","z":13}
 46 pattern{} above{}
-47 623 word{"t":"Two Hellfire missiles","k":"From an unmanned aircraft","z":12}
+47 above{"z":0.9} word{"t":"Two Hellfire missiles","k":"From an unmanned aircraft","z":12}
 48 balcony{}
 49 word{"t":"The only person killed","k":"According to US officials","z":12}
 50 balcony{}
@@ -101,7 +101,7 @@ PLAN=X('''
 97 42148 3458
 98 4168
 99 1793
-100 623
+100 4183
 101 word{"t":"A missile cannot cross-examine","z":11}
 102 @EA
 103 dots{"v":224,"t":"people, two cities"}
@@ -204,14 +204,14 @@ PLAN=X('''
 208 clock{"a":370,"b":378,"k":"31 July 2022","u":"TWO HELLFIRE MISSILES"} balcony{}
 209 doc{"k":"CONFIRMED BY US OFFICIALS","t":"The decision","x":["President Biden briefed","A model of the house used in discussions","He asked about the risk to civilians","Final approval on 25 July"],"hl":[3]} 4835 above{}
 210 balcony{"mark":1} 
-211 cols{"t":"The R9X variant","x":[["REPORTED","No explosive warhead, blades that open before impact",""],["OFFICIALLY CONFIRMED","The exact variant","Never"]],"k":2.5} 623
+211 cols{"t":"The R9X variant","x":[["REPORTED","No explosive warhead, blades that open before impact",""],["OFFICIALLY CONFIRMED","The exact variant","Never"]],"k":2.5} 4183
 212 word{"t":"Never officially confirmed","z":12}
 213 word{"t":"Reported, not proved","z":13}
 214 4168
 215 word{"t":"One man dead","z":15}
 216 word{"t":"Family unharmed","z":15}
 217 balcony{}
-218 3458
+218 3059
 219 doc{"k":"KABUL, AUGUST 2021","t":"The earlier mistake","x":["A US drone strike killed ten civilians, including children","Officials first said they hit a terrorist target"],"hl":[0]} 3461 41744
 220 3453
 221 3438
@@ -223,7 +223,7 @@ PLAN=X('''
 227 4331
 228 4181 11
 229 4240 3461
-230 3458
+230 3059
 231 count{"v":21,"u":"YEARS","k":"After September 2001","n":"","d":0.8}
 232 count{"v":24,"u":"YEARS","k":"After Nairobi and Dar es Salaam","n":"","d":0.8}
 233 word{"t":"The deputy was gone","z":13}
@@ -244,7 +244,7 @@ PLAN=X('''
 249 court{}
 250 4168
 251 3458 court{} 41739
-252 3453
+252 3059
 253 1793
 254 list{"t":"What the families never got","x":["An apology","An account of who ordered what","The names of the dead, read to his face"],"b":"■","n":"","k":1.9}
 257 balcony{}
@@ -268,7 +268,7 @@ PLAN=X('''
 275 3453
 276 1944 1183 4168
 277 1711
-278 3461
+278 3059
 279 3458
 ''')
 REEL=[
@@ -288,11 +288,11 @@ R([(0,'lonely'),(5,'dread'),(8,'sad')],'''
 1 @EA
 2 dots{"v":224,"t":"people killed"}
 3 count{"v":4500,"suf":"+","u":"WOUNDED","k":"","n":"","d":1}
-4 8737 41718
+4 8737 3059
 5 doc{"k":"US INDICTMENT","t":"Ayman al-Zawahiri","x":["Alleged role in the bombings","Never tried"],"hl":[1]}
 6 court{}
 7 balcony{}
-8 623
+8 4183
 9 3461 dots{"v":224,"t":"No trial. No answer."}
 '''),
 R([(0,'trap'),(4,'dread'),(8,'resolve')],'''
@@ -311,7 +311,7 @@ R([(0,'dread'),(3,'trap'),(5,'resolve')],'''
 0 above{}
 1 clock{"a":370,"b":378,"k":"31 July 2022","u":"KABUL"} balcony{"mark":1}
 2 word{"t":"Not harmed","k":"The family inside","z":17}
-3 623 balcony{}
+3 above{"z":1} balcony{}
 4 cols{"t":"The blade variant","x":[["REPORTED","By journalists",""],["OFFICIALLY CONFIRMED","","Never"]],"k":1}
 5 4168
 6 word{"t":"One man dead","z":16}

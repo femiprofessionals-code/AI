@@ -22,7 +22,7 @@ def speak(s):
     s=re.sub(r'\b(1[89]\d\d|20\d\d)\b',lambda m:year(int(m[1])),s)
     s=re.sub(r'\b(\d[\d,]*\d|\d)\.(\d+)\b',lambda m:num(int(m[1].replace(',','')))+' point '+' '.join(ON[int(c)] for c in m[2]),s)
     s=re.sub(r'\d[\d,]*\d|\d',lambda m:num(int(m[0].replace(',',''))),s)
-    return s.replace('%',' percent').replace(' US ',' U.S. ').replace('US$','')
+    return s.replace('EFCC','E-F-C-C').replace('%',' percent').replace(' US ',' U.S. ').replace('US$','')
 LEX=json.load(open(A+'/t/lex.json'))
 _v=None
 def init():
