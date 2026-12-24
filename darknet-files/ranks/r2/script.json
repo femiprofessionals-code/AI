@@ -1,0 +1,110 @@
+{
+ "ch": [
+  {
+   "t": "The Only Real Person on the Call",
+   "p": [
+    "Imagine you are sitting at your desk in Hong Kong. Your screen lights up. It is a video call with your chief financial officer in London and several colleagues you recognise. Faces you know. Voices you know. They are calm, they are senior, and they need you to handle a secret transaction. You do what a good employee does. You listen. You follow instructions. Over the days that follow, you send the money in 15 transfers.",
+    "Then you check with head office, and your stomach drops through the floor. There was no secret transaction. There was no meeting. Every other person on that call was fake. You were the only real human in the room, talking to deepfakes built to look and sound like people you trusted. And HK$200 million, about $25.6 million, is gone to five bank accounts.",
+    "We start with him, the finance worker, because he is the victim here and he stands accused of nothing. It is easy, from a safe chair, to say you would never fall for it. He almost did not. That is the part people skip. When the first message arrived, supposedly from the UK based chief financial officer about a confidential deal, he suspected phishing. His instinct was right. Then the fraudsters gave him what looked like proof. A room full of familiar faces. And proof, when it is faked well, is more dangerous than a suspicious email, because it tells your brain to stop asking questions.",
+    "Here it is, plain and complete. In Jan 2024, a finance employee at Arup in Hong Kong was tricked by a deepfake video call into making 15 transfers totalling HK$200 million, about $25.6 million, to five local bank accounts. Hong Kong police described the case in Feb 2024 without naming the company. In May 2024, Arup confirmed it was the victim, said fake voices and images were used, said it had notified police in January, and said its financial stability, operations and internal systems were not compromised. We found no public report of an arrest, or of the money being recovered, as of December 2026. The rest of this video is how a man who spotted the first lie was beaten by the second, and how you stop the same trick at your own desk."
+   ]
+  },
+  {
+   "t": "15 Transfers, HK$200 Million",
+   "p": [
+    "Fifteen transfers. Say that slowly. This was not one panicked click. It was a process, repeated again and again, which tells you how deep the belief went. Each transfer was another moment where a callback, a second approver, or a rule that secret payments still need normal checks could have broken the spell. The fraudsters did not need to hack a bank. They needed one trusted employee to believe an instruction was real, then let the normal payment system do the heavy lifting for them.",
+    "Five bank accounts received the money. That spread is common in fraud, because it makes recovery harder and moves money onward before alarms ring. By the time the worker checked with head office and learned the truth, about a week had passed in the timeline reported from police accounts. A week is forever when money is moving through accounts designed to empty fast.",
+    "And notice what Arup said in May 2024. Fake voices and images were used. Internal systems were not compromised. Operations were not affected. That is a company telling the world, our computers were not breached, our people were targeted. That honesty matters, because the next victim will also have good passwords and updated software and still lose money if the verification habit is weak. This was not a failure of a firewall. It was a failure of proof.",
+    "The amount, HK$200 million, is about $25.6 million at the time, often rounded to $25 million in headlines. Both numbers describe the same loss. Twenty five million dollars is not a rounding error to a family, a business, or a finance team that has to live with the story forever. For a global firm it is survivable. For the man at the desk, it is a memory he will carry into every meeting for the rest of his career, even though the crime was done to him, not by him."
+   ]
+  },
+  {
+   "t": "Who Is Arup",
+   "p": [
+    "Arup is not some tiny firm with no security budget. It is a London based design and engineering consultancy, about 18,500 employees across 34 offices in the reporting at the time, famous for work on buildings the whole world recognises, including the Sydney Opera House. If a firm like that can be hit, the lesson is not that they were careless in some simple way. The lesson is that the attack was built for a world where senior leaders appear on public video, give talks, sit on panels, and leave hours of clean face and voice material online for anyone to copy.",
+    "That public material is the raw ingredient. Police said the deepfakes were built from publicly available video and audio. Think about that for a second. A conference talk meant to win clients becomes training data for a fake chief financial officer. A podcast meant to build trust becomes a voice clone. The fraudsters did not need to break into a server to steal a face. The face was already online, in good light, speaking clearly, wearing a suit.",
+    "Arup's global chief information officer, Rob Greig, said the company faced regular attacks, including invoice fraud, phishing, WhatsApp voice spoofing and deepfakes, and that the number and sophistication had been rising sharply. Rising sharply. He was describing the months around this attack. So this was not a freak bolt from a clear sky. It was the day a rising wave broke over a very large, very respected firm, in a way nobody could ignore.",
+    "And one fake boss is an old trick. Email fraud has worn a boss mask for years. What changed is that now the boss brings colleagues. Now the meeting has several faces nodding along, which makes it feel normal. Social proof is powerful. If one person tells you a secret, you might doubt. If a room full of senior people treats it as routine, you feel like the odd one out for doubting. The fraudsters understood office psychology better than most security posters do."
+   ]
+  },
+  {
+   "t": "The Message He Did Not Trust",
+   "p": [
+    "Rewind to January 2024. A message arrives for the finance employee in Hong Kong. It appears to come from the chief financial officer in the United Kingdom. It is about a secret transaction. Secret is a word that should always slow you down, because secrecy cuts you off from the very people who could check the story. Real confidential deals exist, of course. But a secret that also demands urgency and bypasses normal approval is a red flag wearing a suit.",
+    "He suspected phishing. Give him credit for that, because many retellings treat him as naive and he was not. He did the first thing right. He doubted. If the story ended there, there would be no video. The fraudsters knew doubt was likely, so they planned for it. They did not argue by email. They upgraded the proof. Come to a video call. See us. Hear us. Then decide.",
+    "That upgrade is the whole crime in miniature. A text can be faked by anyone. A voice note feels personal. A video call feels like presence. Our brains are wired to trust a face that moves and a voice that matches it. For most of human history, seeing a person speak was proof they were there. That rule is now broken, and it broke faster than office habits could catch up.",
+    "Police accounts, reported by CNN, The Guardian and Hong Kong media, say he joined a video conference where the chief financial officer and other staff appeared. Everyone except him was a deepfake recreation. Reports from Hong Kong police, via Hong Kong Free Press and later summaries, say the deepfake videos were pre-recorded and did not involve real dialogue or interaction with the victim, with orders carried on by instant message. Sit with that detail, because it is the small thing that reveals the machine. They may not have needed a live conversation at all. A staged meeting, familiar faces saying the right lines, then written instructions to do the payments. Theatre, not technology magic."
+   ]
+  },
+  {
+   "t": "The Call That Removed His Doubt",
+   "p": [
+    "Picture the call as he saw it. This is a reconstruction, because no recording of the actual call has ever been made public. Tiles on a screen. Names he knows. A senior leader leading. Colleagues listening. Nobody laughing at the wrong moment. Nobody asking him a hard question. Just calm authority and a task. In a real meeting, people interrupt, check calendars, ask for documents. In a fake meeting built to persuade, everything can be smooth, because smooth is the point.",
+    "After the call, the instructions continued and he made the transfers. Fifteen of them. To five accounts. Totalling HK$200 million. If you have ever worked in finance, you know the physical feeling of approving a large payment. The pause before you click. The check of the account number. The thought, is this right. Now imagine that pause filled with the memory of your chief financial officer's face telling you it is right. That is why this worked. The call did not just give information. It gave permission, and permission from senior people is hard to argue with, especially across time zones, especially when secrecy has already isolated you.",
+    "About a week later, he checked with head office and the truth came out. That check, done earlier, would have saved everything. Done later, it only confirmed the loss. Arup notified Hong Kong police in January, police briefed the media in February without naming the firm, and in May Arup confirmed it was the company involved after press reporting identified it. That gap between January and May is not a cover up story on its own. Investigations need time, and naming a victim firm helps fraudsters learn what worked. But the gap also meant other firms spent months hearing about a nameless victim and thinking, that could not be us.",
+    "No computer was hacked, in Arup's own words. None of our internal systems were compromised. That sentence should be printed in every finance office in the world, because it kills the comforting lie that good IT alone keeps money safe. You can have perfect systems and a perfect fake meeting, and the money will still leave through the front door, approved by a real employee who believed he was doing his job."
+   ]
+  },
+  {
+   "t": "How You Build a Fake Colleague",
+   "p": [
+    "So how do you build a fake colleague? You start with public video and audio, as police said. Talks, interviews, webinars, any clip where the person faces the camera and speaks clearly. Software learns the face, the voice, the way the mouth moves. Then you generate new footage of that person saying lines they never said. The quality does not need to be perfect for a short call on a laptop screen, especially if the viewer already expects to see that person and wants the meeting to be real.",
+    "How hard is it? After the attack, Arup's own chief information officer, Rob Greig, tried it on himself. He told the World Economic Forum that with free, open source software, he made a deepfake of himself in about 45 minutes. That was one curious man, in under an hour, with no victim in mind. Now imagine a team with weeks to prepare, and HK$200 million at the end of it.",
+    "Add colleagues and the trick gets stronger. One fake face might look slightly off. A grid of faces feels like an office. Your eye moves from tile to tile, you hear familiar voices, you stop inspecting any single face closely. Add instant messages after the call and you avoid the hardest part, a long live conversation where a victim might ask an unexpected question. Keep it short, keep it senior, keep it secret, then move to text where scripts are easy to control.",
+    "So the question that should keep you awake is not only who did it, although that matters. It is whether your workplace would catch it tomorrow. Because the same public material exists for thousands of executives. The same secrecy and urgency script works in any language. The same finance worker, in Lagos, London, Hong Kong or Houston, can be isolated by a message that says do not tell anyone yet.",
+    "There is an answer. It is one habit, and it is almost embarrassingly simple. But first, feel the weight of the problem. If seeing is no longer believing, what is believing now? It cannot be a face. It cannot be a voice. It has to be a channel you control, a number you already had, a second person who must approve, a code word agreed in person before any crisis. Trust has to move from appearance to procedure. That feels cold in a friendly office. It is also how money stays put.",
+    "Sometimes a small ordinary thing saves a big firm. A callback. Not a reply in the same thread. Not a number in the suspicious message. A call to the number in the company directory, to a person who can say, I never asked for that. Sixty seconds. That is the hero of this video, and it is not software. It is a habit."
+   ]
+  },
+  {
+   "t": "The Small Thing - One Callback",
+   "p": [
+    "Here is the habit, in plain steps you can use today. If a message, voice note or video call asks for money, secrecy or urgency, stop the thread. Do not use any link or number in that message. Call the person back on a number you already had before the message arrived, or walk to their office, or ask a second senior person through a separate channel. For large payments, require two approvers who do not both take instructions from the same call. Agree a family or team code word for real emergencies, in person, and change it if it leaks.",
+    "That sounds basic, and basic is good, because basic works under pressure. A finance worker in a rush will not run a forensic deepfake analysis. He might, if the rule is clear and his boss backs him, say, I need to call you back on the directory number before I move money. A real chief financial officer will respect that. A fake one will push, rush and guilt trip, which tells you everything.",
+    "Arup's own warning after the case, through its chief information officer and an internal memo from its East Asia regional chairman Michael Kwok reported by CNN, was that frequency and sophistication were rising globally and everyone had a duty to stay alert. That is not blame aimed at one worker. That is a firm telling its people, the threat is now part of the job, so the check is part of the job too.",
+    "And if you run a small business and think $25 million cases have nothing to do with you, shrink the number and the script still works. A fake boss voice note asking a bookkeeper to pay a supplier today. A fake video call with a director asking for a deposit. The amount changes. The isolation, secrecy and familiar face do not. Your defence is the same callback, scaled to your size."
+   ]
+  },
+  {
+   "t": "No Arrests Announced, Lesson Left",
+   "p": [
+    "Where does the case stand? Arup confirmed the fraud in May 2024, said fake voices and images were used, said systems were not compromised and operations were not affected, and said the incident was still under investigation at that time. Hong Kong police described the transfers and the deepfake call. We searched again in December 2026, and found no public report of an arrest in this case, and no public report that the money came back. We will not invent an ending the record does not give us. If police announce arrests, we will update. Until then, the honest ending is a lesson, not a capture.",
+    "That lesson is worth more than it sounds. Every office that adds a callback rule because of this video makes the next fake meeting harder. Every family that agrees a code word makes a fake emergency call weaker. Every finance worker who hears that the Arup employee suspected phishing first will feel less shame about doubting a senior face, and doubt, acted on early, is protection.",
+    "So we end where we started, in that video call grid, with one real man and a room of fakes. He was not foolish. He was outnumbered by people who were not there. The next time a familiar face asks you for secret money, remember him, and do the small thing he was not given a rule to do. Hang up. Call back on a number you already trust. Let a real boss prove it in a channel you control.",
+    "If this helped you, watch our Hushpuppi video next, because he fooled the world with a fake life on Instagram, and the line from his screen to this video call is shorter than you think. It is linked in the description and pinned below. Subscribe to Darknet Files, turn on notifications, and send this to one person who approves payments. You might save their firm $25 million with a 60 second habit."
+   ]
+  }
+ ],
+ "reels": [
+  {
+   "title": "Only He Was Real",
+   "screen": "ONLY HE WAS REAL",
+   "script": "He joined a video call with his chief financial officer and colleagues he recognised. Faces, voices, calm senior authority. He sent HK$200 million, about $25.6 million, in 15 transfers. Then he checked with head office. There was no meeting. Every other person on the call was a deepfake. He was the only real human there. Arup confirmed it in May 2024 and said no internal systems were hacked. A face on a screen is not proof anymore. Call back on a number you already trust. Full video linked. Send this to one person today.",
+   "bridge": "Full Darknet Files film linked."
+  },
+  {
+   "title": "He Suspected Phishing First",
+   "screen": "HE DOUBTED FIRST",
+   "script": "Stop calling him naive. When the first message arrived, supposedly from the UK chief financial officer about a secret deal, the Hong Kong finance worker suspected phishing. His instinct was right. Then fraudsters gave him a video call full of familiar faces, and his doubt died. That is the trick. Fake proof beats a suspicious email. Police said the fakes were built from public video and audio. If a call asks for secret money, hang up and call back on a directory number. Full story linked. Send this to one person today.",
+   "bridge": "Share this with your finance team."
+  },
+  {
+   "title": "No Hack, Still $25 Million Gone",
+   "screen": "NO HACK. $25M GONE.",
+   "script": "Arup said it plainly. Fake voices and images were used, and none of our internal systems were compromised. No hacked server. No broken firewall. Just a person, a fake meeting, and a payment process that trusted a face. Fifteen transfers to five accounts, HK$200 million in total. Good IT alone does not protect money if verification is weak. Two approvers, a callback rule, no secret payments without normal checks. That is the defence. Watch the full Darknet Files video. Send this to one person today.",
+   "bridge": "Full film linked - the 60 second habit."
+  },
+  {
+   "title": "Built From Public Video",
+   "screen": "BUILT FROM YOUTUBE",
+   "script": "Where did the fake chief financial officer come from? Police said publicly available video and audio. Conference talks, interviews, webinars, clean footage of a senior leader speaking to camera. Software learns the face and voice, then makes that person say lines they never said. Add fake colleagues in a grid and it feels like a real office. Your boss's public videos are now raw material. That is why appearance cannot be proof. Procedure is proof. Call back separately. Full video linked. Send this to one person today.",
+   "bridge": "Send this to anyone who posts executive video."
+  },
+  {
+   "title": "The 60 Second Save",
+   "screen": "CALL BACK. SAVE MILLIONS.",
+   "script": "Here is the habit that could have stopped 15 transfers. If a message or video call asks for secret, urgent money, stop that thread. Do not use numbers in the message. Call the person on a number you already had, or get a second approver through a separate channel. A real boss will respect the check. A fake boss will rush and guilt trip you, and that rush is your answer. Sixty seconds. That is the save. Arup lost about $25.6 million learning it. Full video linked. Send this to one person today.",
+   "bridge": "Full film linked - use this rule today."
+  }
+ ]
+}

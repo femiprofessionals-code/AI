@@ -1,6 +1,8 @@
 # confirm on each chosen clip's own page that it carries the free licence
 import json,sys,time,urllib.request
 N={a:b for L in json.load(open('build/mk.json')).values() for a,b in L}
+import re
+for t in open('build/mk2.log'):N.update({a:b for a,b in re.findall(r'(\d+) ([a-z0-9-]+-[a-z0-9-]+)',t)})
 F=json.load(open('build/lic.json'))
 er='?'
 for i in sys.argv[1:]:
