@@ -14,7 +14,7 @@ big(5,'But they’re not<br>coming home.',{y:1130});
 cap(6,'Somewhere, a mother still cooks<br>too much food.');cap(7,'Somebody still waits<br>by the window.');
 const num=(id,i,at,who,L)=>{const b=Math.min(e(i)+.6,(D.s[i+1]?.[0]??99)-.3);add(id+'k',s(i)-.04,b,`<div class=who style="top:560px">${who}</div>`);
  L.forEach(([n,l,y,t],k)=>add(id+k,(t??at)-.05,b,`<div class=num style="top:${y}px">${n}</div><div class=lab style="top:${y+206}px">${l}</div>`,.3))};
-num('na',8,word(8,'nearly')[2],'Across Africa, in one year',[['23,872','deaths linked to militant Islamist violence<span>Africa Center, 12 months to June 2026</span>',640]]);
+num('na',8,word(8,'nearly')[2],'Across Africa, in one year',[['23,872','deaths linked to militant violence<span>Africa Center, 12 months to June 2026</span>',640]]);
 num('nb',9,word(9,'more')[2],'Nigeria',[['3,747','killed',640],['3,380','taken away<span>PLAC, all insecurity, Dec 2025 to Nov 2026</span>',960]]);
 num('nc',10,word(10,'more')[2],'Pakistan',[['639','civilians killed',640],['704','security personnel killed<span>PICSS via Daily Times, Jan to Nov 2026</span>',960]]);
 cap(11,'But families don’t grieve numbers.');big(12,'They grieve names.',{y:1290});
