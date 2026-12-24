@@ -10,7 +10,7 @@ for ln in (PL['PLAN'] if full else PL['REEL'][int(nm[4])-1]['plan']).strip().spl
     ln=ln.strip()
     if not ln or ln[0]=='#':continue
     a,_,o=ln.partition(' | ');i,_,src=a.partition(' ');k,_,f=i.partition('.');k=int(k);s=W[k];t=s['a']-.08+(float('.'+f)*(s['b']-s['a']) if f else 0);src=re.findall(r'\w+\{.*?\}(?=\s|$)|\S+',src);rows.append([t,[CL.get(x,x) for x in src],o.strip()])
-POOL=['144 269 1711 1787 4915','242 308 1781 1808 39854 41642 221','4547 4809 4807 914 918 4835','4603 4610 4658','4330 4331 4332 11 4240 2034 4495','4079 4265 4168 4169 4170 4457 4459 4499 4299','3438 3453 3458 3461 41718 41739 42148','4196 3109','18299 18302 5024 5023 5025','3925 3923 3978 5294 5197','1183 1944 3876 3980 2246']
+POOL=['144 269 1711 1787 4915','242 308 1781 1808 39854 41642 221','4547 4809 4807 914 918 4835','4603 4610 4658','4330 4331 4332 11 4240 2034 4495','4079 4265 4168 4169 4170 4457 4499 4299','3438 3453 3458 3461 41718 41739 42148','4196 3109','18299 18302 5024 5023 5025','3925 3923 3978 5294 5197','1183 1944 3876 3980 2246']
 POOL=[[y for y in q.split() if os.path.exists(RAW+y+'.mp4')] for q in POOL];cnt={}
 def vary(x):   # after five uses of one clip, borrow the least used clip of the same kind
     x=CL.get(x,x)
