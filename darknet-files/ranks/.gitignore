@@ -4,3 +4,4 @@ out/
 vo/
 deliver/
 __pycache__/
+!img/

@@ -15,6 +15,8 @@ class Fix:
     def reel(z,k,a,b):
         assert a in z.D['reels'][k-1]['script'],a;z.D['reels'][k-1]['script']=z.D['reels'][k-1]['script'].replace(a,b)
     def save(z):
+        for c in z.D['ch']:c['p']=[re.sub(r'(\w)- (?=\w)',r'\1-',p) for p in c['p']]   # words split at a line end
+        for r in z.D['reels']:r['script']=re.sub(r'(\w)- (?=\w)',r'\1-',r['script'])
         C=[p for c in z.D['ch'] for p in c['p']]
         for c in z.D['ch']:c['p']=[re.sub(r'\bfilm\b','video',re.sub(r'\bfilms\b','videos',p)) for p in c['p']]
         for r in z.D['reels']:r['script']=re.sub(r'\bfilm\b','video',r['script'].replace('Share this with one person today because one careful check can stop the next loss before it starts.','Send this to one person today.'))

@@ -1,5 +1,5 @@
 CH=['The Only Real Person on the Call','15 Transfers, HK$200 Million','Who Is Arup','The Message He Did Not Trust','The Call That Removed His Doubt','How You Build a Fake Colleague','One Callback','No Arrests Announced, Lesson Left']
-CLIP={'x39789':.86,'x4701':.72,'x144':.12,'x1711':.62,'x1808':.35,'x4533':.8,'x4500':.28,'x4714':.68,'x4708':.3,'x31413':.42,'x221':.75,'x1787':.22,'x242':.15,'x2968':.12,'x4007':.42,'x307':.35,'x241':.7,'x39774':.27,'x4513':.45,'x4607':.55,'x308':.3,'x4547':.45}
+CLIP={'4500':'4513','x39789':.86,'x4701':.72,'x144':.12,'x1711':.62,'x1808':.35,'x4533':.8,'x4500':.28,'x4714':.68,'x4708':.3,'x31413':.42,'x221':.75,'x1787':.22,'x242':.15,'x2968':.12,'x4007':.42,'x307':.35,'x241':.7,'x39774':.27,'x4513':.45,'x4607':.55,'x308':.3,'x4547':.45}
 KEY=-2
 MOOD=[(0,'lonely'),(9,'dread'),(16,'sad'),(20,'trap'),(25,'drive'),(31,'drive'),(42,'dread'),(50,'sad'),(55,'trap'),(59,'dread'),(71,'trap'),(79,'dread'),(92,'drive'),(105,'dread'),(112,'quiet'),(123,'drive'),(135,'dread'),(142,'trap'),(146,'dread'),(157,'trap'),(163,'dread'),(171,'lonely'),(178,'resolve'),(186,'resolve'),(197,'trap'),(206,'quiet'),(213,'resolve'),(217,'sad'),(220,'resolve'),(224,'resolve')]
 IN='chat{"n":"Chief Financial Officer (UK)","m":[["in","I need your help with something."],["in","It is a secret transaction. Please do not discuss it with anyone."],["in","Can you join a video call?"]]}'
@@ -39,11 +39,11 @@ PLAN='''
 41 4240
 42 4265 | k:Arup, May 2024
 43 grid{"fake":1,"at":0.4,"still":1}
-44 7877 41642 | k:Internal systems / Not compromised
+44 41642 41642 | k:Internal systems / Not compromised
 45 918
 46 4170 word{"t":"Our people were targeted","z":11}
 47 41642 4607
-48 7892
+48 4603
 49 word{"t":"A failure of proof","z":13}
 50 count{"v":25.6,"pre":"$","u":"MILLION","k":"HK$200 million, or about","n":"Often rounded to $25 million in headlines","d":1.4,"dp":1}
 52 4533 5024
@@ -58,7 +58,7 @@ PLAN='''
 61 4330
 62 4547 grid{"fake":1,"still":1}
 63 wave{}
-64 7877
+64 41642
 65 grid{"still":1,"x":[["Chief Financial Officer",""]],"one":1}
 66 list{"t":"What Arup said it was facing","x":["Invoice fraud","Phishing","WhatsApp voice spoofing","Deepfakes"],"b":"■","n":"Rob Greig, Arup chief information officer","k":1.6}
 67 price{"up":1}
@@ -99,7 +99,7 @@ PLAN='''
 105 4330 grid{}
 106 grid{"fake":1,"at":0.3,"still":1}
 107 doc{"k":"REPORTED","t":"What police described","x":["The videos were made in advance","No real conversation with him","Orders continued by instant message"],"hl":[1]} 1787
-108 7892
+108 4603
 109 grid{"fake":1,"still":1}
 110 4547 144
 111 word{"t":"Theatre, not magic","z":13}
@@ -127,11 +127,11 @@ PLAN='''
 139 4079
 140 4332
 141 914 918
-142 7877 | k:No computer was hacked / In Arup's own words
+142 41642 | k:No computer was hacked / In Arup's own words
 143 word{"t":"None of our internal systems were compromised","k":"Arup, May 2024","z":8}
-144 4607 7892
+144 4607 4603
 145 41642 4168 1808
-146 7892 | c:How do you build a fake colleague?
+146 4603 | c:How do you build a fake colleague?
 147 221
 148 4547 221
 149 mesh{}
@@ -221,7 +221,7 @@ R([(0,'dread'),(4,'drive'),(8,'resolve')],'''
 3 144
 4 word{"t":"There was no meeting","z":13}
 5 grid{"fake":1,"at":0.5,"still":1}
-7 4265 7877
+7 4265 41642
 8 221
 9 2968
 10 1711
@@ -241,8 +241,8 @@ R([(0,'lonely'),(3,'dread'),(7,'resolve')],'''
 R([(0,'dread'),(5,'drive'),(7,'resolve')],'''
 0 4265
 1 grid{"fake":1,"still":1}
-2 7877
-3 7892
+2 41642
+3 4603
 4 39854 grid{"still":1}
 5 transfers{}
 6 41642 5024
