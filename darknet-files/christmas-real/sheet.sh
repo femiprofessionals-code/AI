@@ -1,0 +1,3 @@
+# contact sheet of clip thumbnails: sheet.sh out id...
+o=$1;shift;mkdir -p build/th;printf '%s\n' "$@" | xargs -P5 -I{} sh -c '[ -s build/th/{}.jpg ] || curl -s -m 20 -A "Mozilla/5.0 media-search" -o build/th/{}.jpg https://assets.mixkit.co/videos/{}/{}-thumb-360-0.jpg'
+montage -label '%t' $(for i in "$@";do file build/th/$i.jpg | grep -q JPEG && echo build/th/$i.jpg;done) -resize 300x -tile 7x -geometry +3+3 -background white build/$o.jpg

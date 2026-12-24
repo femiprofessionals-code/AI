@@ -1,0 +1,20 @@
+video: candles
+image: empty chair
+image: christmas dinner table
+video: christmas tree lights
+video: sunrise
+image: candles memorial
+image: classroom Nigeria
+image: church Nigeria interior
+video: Nigeria
+image: school bag
+image: empty chairs memorial
+image: safety helmet vest
+image: handbag chair
+image: vigil Nigeria candle
+video: church candles
+image: chair window dark
+image: sunrise Nigeria
+image: eyeglasses newspaper
+video: classroom
+video: table food
