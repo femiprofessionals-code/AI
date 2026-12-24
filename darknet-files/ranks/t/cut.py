@@ -74,7 +74,7 @@ def shot(a):
     tag='' if len(s)==5 else 'T';fc=f'[0:v]{v},fps=24,trim=end_frame={n},setsar=1[a]';l='a';k=1
     if tag:I+=['-i',f't/tag{w}.png'];fc+=f';[{l}][{k}:v]overlay[t]';l='t';k+=1
     if ov:I+=['-loop','1','-framerate','24','-t',f'{n/24+.2:.2f}','-i',ov];d=n/24;fc+=f';[{k}:v]format=rgba,fade=in:st={0 if s[3][:2]=='h:' else .25}:d={0.01 if s[3][:2]=='h:' else .35}:alpha=1,fade=out:st={max(.8,min(d-.4,3.2) if s[3][:2]=='h:' else d-.4):.2f}:d=0.35:alpha=1[o];[{l}][o]overlay=shortest=0[z]';l='z'
-    subprocess.run(['ffmpeg','-v','error','-y',*I,'-filter_complex',fc+f';[{l}]format=yuv420p[y]','-map','[y]','-frames:v',str(n),'-r','24','-an','-c:v','libx264','-preset','veryfast','-crf','20.5','-threads','1','-video_track_timescale','24000',o+'.part.mp4'],check=True);os.rename(o+'.part.mp4',o);return o
+    subprocess.run(['ffmpeg','-v','error','-y',*I,'-filter_complex',fc+f';[{l}]format=yuv420p[y]','-map','[y]','-frames:v',str(n),'-r','24','-an','-c:v','libx264','-preset','veryfast','-crf','22.5' if full else '19','-maxrate','7M','-bufsize','9M','-threads','1','-video_track_timescale','24000',o+'.part.mp4'],check=True);os.rename(o+'.part.mp4',o);return o
 if step=='shots':
     with Pool(4) as P:O=list(P.map(shot,enumerate(S)))
     open(f'{B}{nm}.txt','w').write(''.join(f"file '{os.path.abspath(o)}'\n" for o in O));print(nm,'shots done',len(O))
