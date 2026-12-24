@@ -1,4 +1,4 @@
-THEY SHOULD BE HERE THIS CHRISTMAS (version 6 - asks viewers if they want the memorial)
+THEY SHOULD BE HERE THIS CHRISTMAS (version 7 - asks viewers if they want the memorial)
 Darknet Files - vertical short, 70 seconds
 
 TITLE
@@ -34,6 +34,7 @@ Photos, all CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/), cropped an
 - "Nigerian village" by Melvin "Buddy" Baker https://www.flickr.com/photos/i_level_news/4667530249
 - "Qila Sheikhupura" by Guilhem Vellut https://www.flickr.com/photos/o_0/15298658448
 Video clips: Mixkit (Stock Video Free License).
+Table sound: "Restaurant ambience" by stephan, public domain, Wikimedia Commons.
 Music: original score, played with the MuseScore General sound library (MIT licence).
 Narration: synthetic voice. Switch on the platform's AI-content label if it asks about synthetic voices.
 

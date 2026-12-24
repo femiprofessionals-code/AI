@@ -88,9 +88,17 @@ raw=subprocess.run(['ffmpeg','-v','error','-i','build/v5.wav','-af','highpass=70
 v=np.frombuffer(raw,np.float32).astype(float);V=np.zeros(N);n=min(N,len(v));V[:n]=v[:n];room=fftconvolve(V,ir[:int(.9*SR)].mean(1))[:N]
 sp=fftconvolve(np.abs(V),np.ones(9600)/9600,'same');ac=sp>.12*sp.max();k=.12/np.sqrt((V[ac]**2).mean());V=V*k+room*k*.05
 duck=uniform_filter1d(1-.52*np.clip(sp/(.35*sp.max()),0,1),12000)
-mus*=.135/np.sqrt((mus[int(s(17)*SR):int(s(26)*SR)]**2).mean());lev=[(0,11),(s(5),9),(s(6),5.5),(s(8),7.5),(s(11),8),(s(12),5),(s(13)-.3,1),(s(16),2.5),(s(17),2),(s(20),-.5),(s(23),-3.5),(s(26)-.3,-3.5),(s(26)+.1,3),(LIGHT-.1,2),(LIGHT+.1,-1.6),(E,-1.6)]
+mus*=.135/np.sqrt((mus[int(s(17)*SR):int(s(26)*SR)]**2).mean());lev=[(0,11),(s(5)-.5,8),(s(5)-.3,3),(s(6),5.5),(s(8),7.5),(s(11),8),(s(12),5),(s(13)-.3,1),(s(16),2.5),(s(17),2),(s(20),-.5),(s(23),-3.5),(s(26)-.3,-3.5),(s(26)+.1,3),(LIGHT-.1,2),(LIGHT+.1,-1.6),(E,-1.6)]
 mus*=10**(np.interp(np.arange(N)/SR,*zip(*lev))/20)[:,None];mus*=np.clip((E-np.arange(N)/SR)/1.2,0,1)[:,None]
-mx=mus*duck[:,None]+V[:,None];c=10**(-1.8/20);g=c/np.maximum(maximum_filter1d(np.abs(mx).max(1),481),c);mx*=uniform_filter1d(g,481)[:,None]
+# life at the table: a real dining room swells under the family, then is gone in a breath when they are not coming home
+fxr=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-ss','20','-t','16','-i','build/fx/rest.ogg','-af','highpass=120,lowpass=9000','-ar',str(SR),'-ac','2','-f','f32le','-'],capture_output=True).stdout,np.float32).reshape(-1,2).astype(float)
+fxr/=np.sqrt((fxr**2).mean());cut=s(5)-.42;tt=np.arange(N)/SR;fx=np.zeros((N,2));a0=int((s(1)-.3)*SR);b0=int((cut+.3)*SR);fx[a0:b0]=fxr[:b0-a0]
+fx*=(np.interp(tt,[s(1)-.3,s(2)-.3,s(2)+.3,s(4),cut,cut+.28],[0,.010,.034,.046,.052,0]))[:,None]
+# winter wind behind the window and the empty chair
+wn=np.stack([sosfilt(butter(2,(180,700),'band',fs=SR,output='sos'),rng.normal(size=N)) for _ in(0,1)],1);wn/=np.sqrt((wn**2).mean());gust=1+.45*np.sin(tt*1.1)+.3*np.sin(tt*2.7+1)
+fx+=wn*(gust*np.interp(tt,[0,.8,s(1),s(2)-.3,s(5),s(5)+.8,s(6)+.4,s(7)-.3,s(8)-.5,s(8)+.6,s(26)+.3,s(27),LIGHT-.1,LIGHT+.4],[.009,.009,.007,0,0,.007,.004,.013,.013,0,0,.010,.010,0]))[:,None]
+print('table sound',round(20*np.log10(np.sqrt((fx[int(s(2)*SR):int(s(4)*SR)]**2).mean())),1))
+mx=mus*duck[:,None]+V[:,None]+fx;c=10**(-1.8/20);g=c/np.maximum(maximum_filter1d(np.abs(mx).max(1),481),c);mx*=uniform_filter1d(g,481)[:,None]
 wavfile.write('out/mix5.wav',SR,(np.clip(mx,-c,c)*32767).astype(np.int16));json.dump(dict(E=E,f=LIGHT),open('build/time.json','w'))
 r=lambda x,a,b:round(20*np.log10(np.sqrt((x[int(a*SR):int(b*SR)]**2).mean())+1e-9),1)
 for nm,a,b in(('chair',0,5),('wait',6,8),('counts',8,11),('names',11,13),('hero',13,16),('promise',17,23),('ask',23,26),('chair2',26,27)):a=s(a) if a else 0;b=s(b);print(nm,round(a,1),'music',r(mus*duck[:,None],a,b),'voice',r(V,a,b))
