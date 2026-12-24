@@ -26,14 +26,14 @@ add('rem',42.76,45.58,`<div class=box><div class=t>Write in the comments</div><d
 cap(44.4,45.56,'Send this to somebody.');cap(45.68,47.88,'Let one family know<br>we haven’t forgotten.');cap(47.98,49.3,'Christmas is here.');
 cap(49.42,50.35,'And that chair...');cap(50.42,51.6,'is still empty.');
 add('tag',39.8,51.5,'<div class=tag>One-hour memorial on this channel</div>',.4);
-add('end',51.8,99,`<div class=mk style="top:560px">Watch the one-hour memorial</div><div class=logo style="top:632px">${brand}</div><div class=mk2 style="top:830px">No blood. No show. Just their names.</div>`,.35);
+add('end',51.8,99,`<div class=mk style="top:1090px">Watch the one-hour memorial</div><div class=logo style="top:1156px">${brand}</div><div class=mk2 style="top:1346px">No blood. No show. Just their names.</div>`,.35);
 const font=fs.readFileSync('oswald-600.woff2').toString('base64');
 const css=`@font-face{font-family:Oswald;src:url(data:font/woff2;base64,${font});font-weight:200 700}*{margin:0;box-sizing:border-box}body{width:1080px;height:1920px;position:relative;font-family:Inter;color:#f4efe6;background:transparent;text-align:center}
 div{text-shadow:0 2px 14px rgba(0,0,0,.65),0 0 3px rgba(0,0,0,.5)}
 .cap{position:absolute;left:90px;right:90px;top:1330px;font-weight:600;font-size:56px;line-height:1.25;letter-spacing:-.5px}
 .brand{position:absolute;left:0;right:0;top:150px;font:600 34px Oswald;letter-spacing:7px}.brand i,.logo i{font-style:normal;color:#e0332b;margin-left:.22em}.brand b,.logo b{font-weight:600}
 .tag{position:absolute;left:0;right:0;top:210px;font-weight:500;font-size:32px}
-.src{position:absolute;left:0;right:0;top:1500px;font-weight:500;font-size:25px;opacity:.72}
+.src{position:absolute;left:0;right:0;top:1498px;font-weight:500;font-size:29px;opacity:.85}
 .who{position:absolute;left:80px;right:80px;font-weight:600;font-size:40px}
 .num{position:absolute;left:0;right:0;font:600 216px/1 Oswald;letter-spacing:-2px}
 .lab{position:absolute;left:80px;right:80px;margin-top:26px;font-weight:600;font-size:42px;line-height:1.28}.lab span{display:block;font-weight:500;font-size:31px;opacity:.85;margin-top:8px}
