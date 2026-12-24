@@ -3,7 +3,7 @@ import json,subprocess,numpy as np
 from scipy.signal import butter,sosfilt,fftconvolve
 from scipy.io import wavfile
 from scipy.ndimage import maximum_filter1d,uniform_filter1d
-SR=48000;W=json.load(open('vo/reel1.w.json'));PRE=.25;TAIL=3.1;E=round((W['end']+PRE+TAIL)*24)/24;N=round(E*SR)
+SR=48000;W=json.load(open('vo/reel1.w.json'));PRE=.25;TAIL=2.75;E=round((W['end']+PRE+TAIL)*24)/24;N=round(E*SR)
 s=lambda i:W['s'][i][0]+PRE
 def w(i,t):return [x for x in W['w'] if x[1]==i and t in x[0]][0][2]+PRE
 rng=np.random.default_rng(7);dry=np.zeros((N+SR*8,2));wet=np.zeros_like(dry)
