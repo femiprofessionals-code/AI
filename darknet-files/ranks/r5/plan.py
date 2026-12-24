@@ -249,7 +249,7 @@ PLAN=X('''
 254 list{"t":"What the families never got","x":["An apology","An account of who ordered what","The names of the dead, read to his face"],"b":"■","n":"","k":1.9}
 257 balcony{}
 258 3672 court{}
-259 4644
+259 4644 924
 260 word{"t":"Big men fall by small things","z":11}
 261 924
 262 above{}
