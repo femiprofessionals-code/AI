@@ -102,7 +102,7 @@ PLAN=X('''
 98 3672
 99 court{}
 100 4240
-101 4513
+101 241
 102 4644
 103 11 5294
 104 4835
@@ -174,7 +174,7 @@ PLAN=X('''
 170 5294
 171 241
 172 11 4533
-173 4513
+173 307
 174 924 307
 175 word{"t":"A hole","k":"In the bank","z":19}
 176 4330
@@ -190,7 +190,7 @@ PLAN=X('''
 186 court{}
 187 word{"t":"The case for it","z":15}
 188 3672
-189 4513
+189 4533
 190 18299 3672
 191 word{"t":"The case against it","z":15}
 192 11
@@ -239,7 +239,7 @@ R([(0,'drive'),(3,'dread'),(6,'resolve')],'''
 3 count{"v":191.4,"dp":1,"pre":"₦","u":"BILLION","k":"Forfeited","n":"Valued by the Central Bank","d":1.2,"z":19}
 4 tiles{"v":94,"t":"PROPERTIES"}
 5 count{"v":100,"u":"COMPANIES","k":"Shares in","n":"","d":0.6}
-6 18299 4738
+6 307 bank{"q":12}
 7 4240
 8 court{}
 '''),
@@ -253,7 +253,7 @@ R([(0,'drive'),(3,'dread'),(6,'sad')],'''
 6 bank{"q":12} 18299
 '''),
 R([(0,'trap'),(3,'dread'),(6,'drive')],'''
-0 4513
+0 4533
 1 tiles{"v":94,"t":"PROPERTIES"} @WD
 2 cols{"t":"Shares in 100 companies","x":[["LISTED","80",""],["UNLISTED","20",""]],"k":1}
 3 count{"v":191.4,"dp":1,"pre":"₦","u":"BILLION","k":"Central Bank valuation","n":"","d":1.2,"z":19}
