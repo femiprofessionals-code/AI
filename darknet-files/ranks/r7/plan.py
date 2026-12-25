@@ -53,7 +53,7 @@ PLAN=X('''
 45 word{"t":"So were the bad loans","z":13}
 46 4644
 47 4027
-48 4547 4809 924 308
+48 4547 4809 918 308
 49 4533
 50 @NG
 51 price{} 4359
@@ -84,7 +84,7 @@ PLAN=X('''
 80 count{"v":70,"suf":"%","u":"OF BAD LOANS","k":"Tied to her family and associates","n":"According to a Lagos Business School case summary","d":1.4} 4809
 81 word{"t":"What the summary says","n":"Lagos Business School case repository","z":13}
 82 word{"t":"Connected lending","z":15}
-83 924
+83 914
 84 5294
 85 308
 86 18302 11 1514
@@ -175,7 +175,7 @@ PLAN=X('''
 171 241
 172 11 4533
 173 307
-174 924 307
+174 4807 307
 175 word{"t":"A hole","k":"In the bank","z":19}
 176 4330
 177 bank{"q":12}
@@ -198,7 +198,7 @@ PLAN=X('''
 194 tiles{"v":94,"t":"PROPERTIES"}
 195 word{"t":"A price list for freedom","z":13}
 196 list{"t":"What the state must publish","x":["The assets","The valuations","The sales","Where the money went"],"b":"■","n":"","k":1.6} 4835
-197 924 4547
+197 918 4547
 198 word{"t":"And AMCON?","z":18}
 199 word{"k":"Created 2010","t":"The bad bank","z":17}
 200 flow8{} 18302
@@ -272,7 +272,7 @@ R([(0,'dread'),(2,'quiet'),(4,'sad')],'''
 '''),
 R([(0,'trap'),(3,'dread'),(5,'sad')],'''
 0 word{"t":"Connected lending","z":14}
-1 924 307
+1 914 307
 2 11 price{}
 3 count{"v":70,"suf":"%","u":"OF BAD LOANS","k":"Tied to family and associates","n":"According to a Lagos Business School case summary","d":1.2}
 4 list{"t":"What she admitted","x":["Loans beyond limits","False accounts","No due process"],"b":"■","n":"","k":1.2}
