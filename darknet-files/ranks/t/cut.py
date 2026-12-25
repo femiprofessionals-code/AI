@@ -36,7 +36,7 @@ if full:
     pv=''
     for R_ in rows:   # rank 7: no clip twice in a row
         for j,x in enumerate(R_[1]):
-            if r=='r7' and x==pv and x.isdigit():x=R_[1][j]='11' if x!='11' else '2034'
+            if r in ('r6','r7') and x==pv and x.isdigit():x=R_[1][j]=('3093' if r=='r6' else '11') if x!='11' else '4495'
             pv=x
 cards=[]
 if full:

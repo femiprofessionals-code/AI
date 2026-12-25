@@ -8,7 +8,7 @@ PLAN=X('''
 1 4738
 2 @LN 5220 bench{}
 3 2865
-4 2862 5024
+4 2862 2865
 5 3458 bins{}
 6 holes{} boxes{}
 7 count{"v":14,"pre":"£","u":"MILLION, JUST SHORT OF","k":"The court's figure","n":"","d":1.2}
@@ -82,7 +82,7 @@ PLAN=X('''
 76 clock{"a":1279,"b":1279,"still":1,"s":1,"k":"","u":"DOORS LOCKED FOR EASTER"}
 77 bins{}
 78 bins{"t":"WHEELIE BINS"}
-79 18299
+79 5220
 80 bins{}
 81 list{"t":"What stood in the way","x":["Locked doors","An airlock with sliding metal gates","A vault door with combinations","An alarm linked to a monitoring company"],"b":"■","n":"","k":2} boxes{"v":1,"h":1}
 82 3093
@@ -157,14 +157,14 @@ PLAN=X('''
 151 4331
 152 bins{"t":"WHO LOOKS TWICE?"}
 153 1457 boxes{"v":73,"h":1}
-154 2862 18299 4240
+154 2862 5220 4240
 155 11
 156 2861
 157 2865
-158 18302
+158 2865
 159 5220 2861
 160 word{"t":"Two thirds, unaccounted for","z":12}
-161 bench{"gone":1} 5024
+161 bench{"gone":1} 2862
 162 word{"t":"How were they caught?","z":13}
 163 34365
 164 4331
@@ -193,10 +193,10 @@ PLAN=X('''
 187 court{} 4835
 188 word{"t":"What prosecutors claimed","z":13}
 189 word{"t":"The judge was not sure","z":13}
-190 5024
+190 2862
 191 count{"v":27.5,"dp":1,"pre":"£","u":"MILLION","k":"Four men ordered to pay, together","n":"January 2018. Or up to seven more years.","d":1.4} court{}
 192 4835 308
-193 18302
+193 2865
 194 word{"k":"Daniel Jones","t":"More time added","z":14}
 195 word{"k":"Kenny Collins","t":"More time added, 2019","z":13}
 196 word{"k":"Terry Perkins","t":"Died in prison, February 2018","z":11}
@@ -206,7 +206,7 @@ PLAN=X('''
 200 3922
 201 3912
 202 34365
-203 5024
+203 2862
 204 map{"f":[8,45,2.6],"g":[-0.1,51.53,30],"h":["United Kingdom"],"p":[["Islington",-0.1,51.54,1]],"d":2.6} word{"k":"Arrested March 2018","t":"Michael Seed, 57","n":"Electronics and alarm specialist","z":13}
 205 2862 2865 count{"v":143000,"pre":"£","u":"FOUND IN HIS BEDROOM","k":"About","n":"As reported from the trial","d":1.2}
 206 word{"t":"He denied he was Basil","z":13}
