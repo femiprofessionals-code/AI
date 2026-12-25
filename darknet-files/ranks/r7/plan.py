@@ -22,7 +22,7 @@ PLAN=X('''
 14 count{"v":191.4,"dp":1,"pre":"₦","u":"BILLION GIVEN BACK","k":"","n":"","d":0.7}
 15 count{"v":6,"u":"MONTHS","k":"The sentence","n":"","d":0.5}
 16 18302 4835
-17 court{} 4738
+17 court{}
 18 4331
 19 word{"t":"One bank chief","z":15}
 20 word{"t":"One plea","z":18}

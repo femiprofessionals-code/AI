@@ -20,16 +20,24 @@ def lon(x):
         x=min([y for y in ALT if os.path.exists(RAW+y+'.mp4')],key=lambda y:lc.get(y,0));lc[x]=lc.get(x,0)+1
     return x
 lc={}
+if r=='r7':LON+='4330 4331 4332 4240 4181 4183 18302 18299 5023 5025'.split();ALT='4547 4809 4807 914 918 4533 307 308 11 2034 4495 4835 241 5024'.split()
+if r=='r6':LON='4330 4331 4332 4240 4181 4183 2034'.split();ALT='4079 4265 4168 4169 4170 4457 4499 4299 11 4495'.split()   # and US streets out of the London one
 def vary(x):   # after five uses of one clip, borrow the least used clip of the same kind
     x=CL.get(x,x)
     if not x.isdigit() or r=='r1':return x
     if cnt.get(x,0)>=5:
         q=[g for g in POOL if x in g]
+        q=[[y for y in g if y not in LON or not ALT] for g in q];q=[g for g in q if g]
         if q:x=min(q[0],key=lambda y:cnt.get(y,0))
     cnt[x]=cnt.get(x,0)+1;return x
 for R_ in rows:R_[1]=[lon(x) for x in R_[1]]
 if full:
     for R_ in rows:R_[1]=[vary(x) for x in R_[1]]
+    pv=''
+    for R_ in rows:   # rank 7: no clip twice in a row
+        for j,x in enumerate(R_[1]):
+            if r=='r7' and x==pv and x.isdigit():x=R_[1][j]='11' if x!='11' else '2034'
+            pv=x
 cards=[]
 if full:
     for i,s in enumerate(W):
@@ -56,7 +64,7 @@ for s in S:
     if m:
         k=m[1];a=json.loads(m[2]) if m[2] else {}
         if k=='chapter':a=json.loads(s[3]);s[3]=''
-        key=hashlib.md5(json.dumps([k,a,n,w,(4 if a.get('n')==2 else 3) if k=='frame' and w<h else 2]).encode()).hexdigest()[:12];s+=[f'{B}sc/{key}.mp4'];J.append(dict(o=s[4],s=k,a=a,d=n/24,w=w,h=h))
+        key=hashlib.md5(json.dumps([k,a,n,w,(4 if a.get('n')==2 else 3) if k=='frame' and w<h else 3 if k=='bench' else 2]).encode()).hexdigest()[:12];s+=[f'{B}sc/{key}.mp4'];J.append(dict(o=s[4],s=k,a=a,d=n/24,w=w,h=h))
         if k in('count','phones','word'):hits.append(s[0]/24)
         if k=='chat':pings.append(s[0]/24+.4)
     else:

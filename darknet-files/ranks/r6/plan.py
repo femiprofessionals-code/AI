@@ -18,7 +18,7 @@ PLAN=X('''
 11 bench{}
 12 2865 2862
 13 word{"t":"Not funny","z":18}
-14 34365 4163
+14 34365
 15 clock{"a":21,"b":21,"still":1,"s":1,"k":"Friday 3 April 2015","u":"THE ALARM CALL"}
 16 word{"t":"No police response was deemed to be required","k":"The call was graded","z":9}
 17 word{"t":"Nobody came","z":18}
@@ -55,11 +55,11 @@ PLAN=X('''
 48 word{"t":"Two thirds, gone","z":15}
 49 bins{}
 50 11
-51 4738
+51 pub{}
 52 cols{"t":"The crew, and their ages in April 2015","x":[["Brian Reader","76",""],["Kenny Collins","70s",""],["Terry Perkins","66",""],["Daniel Jones","60s",""]],"k":0.5}
 53 4079
 54 2861 2862
-55 4738
+55 word{"t":"Kenny Collins","k":"In his seventies too","z":16}
 56 4168
 57 count{"v":67,"u":"YEARS OLD","k":"Terry Perkins, on the Saturday of the burglary","n":"","d":1}
 58 cols{"t":"Also convicted","x":[["Carl Wood","58",""],["William Lincoln","in his 60s",""],["Hugh Doyle","A plumber","Money laundering offence only"]],"k":1.6}
@@ -67,7 +67,7 @@ PLAN=X('''
 61 word{"t":"Basil","k":"The fifth man","n":"Known only by a nickname","z":20} 3922
 62 3923
 63 5294
-64 4738
+64 2248
 65 3912
 66 pub{}
 67 4079 shaft{}
@@ -99,7 +99,7 @@ PLAN=X('''
 93 holes{"t":" "}
 94 3978
 95 2248
-96 5886
+96 2248
 97 3093 4125 34365
 98 144 word{"t":"The phone rang. Nobody came.","z":12}
 99 11
@@ -108,7 +108,7 @@ PLAN=X('''
 102 shaft{}
 103 5294
 104 2248 holes{}
-105 34365 4163 word{"t":"The signal got out","z":14}
+105 34365 word{"t":"The signal got out","z":14}
 106 clock{"a":21,"b":21,"still":1,"s":1,"k":"Friday 3 April 2015","u":"CONFIRMED INTRUDER ALARM"} 4610
 107 count{"v":3,"u":"HOURS","k":"Already inside for about","n":"","d":0.6}
 108 holes{} bins{}
@@ -139,7 +139,7 @@ PLAN=X('''
 133 word{"t":"It was over","k":"For Brian Reader","z":16}
 134 924
 135 court{}
-136 4738 court{}
+136 court{}
 137 4240
 138 holes{"t":" "} clock{"a":1200,"b":1441,"k":"Saturday 4 April, into Sunday","u":"THEY COME BACK"}
 139 holes{}
@@ -153,7 +153,7 @@ PLAN=X('''
 147 2862 2865
 148 shaft{} bins{}
 149 3912
-150 4738
+150 holes{}
 151 4331
 152 bins{"t":"WHO LOOKS TWICE?"}
 153 1457 boxes{"v":73,"h":1}
@@ -230,7 +230,7 @@ PLAN=X('''
 224 4168
 225 2861 3458 5220
 226 4738
-227 court{} 4738 4835
+227 court{} 4835
 228 court{}
 229 4168
 230 count{"v":10,"u":"YEARS, THE MAXIMUM","k":"For burglary","n":"","d":0.8} court{}
