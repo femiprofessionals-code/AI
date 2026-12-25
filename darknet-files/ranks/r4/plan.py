@@ -114,7 +114,7 @@ PLAN=X('''
 84 clock{"a":84,"b":165,"k":"Motion sensors recorded about","u":"81 MINUTES"}
 85 clock{"a":165,"b":165,"still":1,"k":"They left at about","u":""}
 86 4331
-87 4163 3923
+87 cctv{} 3923
 88 3925
 89 word{"t":"No clear video","z":15}
 90 3923

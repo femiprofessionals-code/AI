@@ -12,6 +12,14 @@ for ln in (PL['PLAN'] if full else PL['REEL'][int(nm[4])-1]['plan']).strip().spl
     a,_,o=ln.partition(' | ');i,_,src=a.partition(' ');k,_,f=i.partition('.');k=int(k);s=W[k];t=s['a']-.08+(float('.'+f)*(s['b']-s['a']) if f else 0);src=re.findall(r'\w+\{.*?\}(?=\s|$)|\S+',src);rows.append([t,[CL.get(x,x) for x in src],o.strip()])
 POOL=['144 269 1711 1787 4915','242 308 1781 1808 39854 41642 221','4547 4809 4807 914 918 4835','4603 4610 4658','4330 4331 4332 11 4240 2034 4495','4079 4265 4168 4169 4170 4457 4499 4299','3438 3453 3458 3461 41718 41739 42148','4196 3109','18299 18302 5024 5023 5025','3925 3923 3978 5294 5197','1183 1944 3876 3980 2246']
 POOL=[[y for y in q.split() if os.path.exists(RAW+y+'.mp4')] for q in POOL];cnt={}
+LON='4079 4265 4168 4169 4170 4457 4499 4299'.split()   # London landmarks stay out of stories set elsewhere
+ALT=dict(r4='4181 4183 4547 4809 4807 914 918',r5='4183 4547 4809 4807 914 918',r7='4183 4547 4809 4807 914 918').get(r,'').split()
+def lon(x):
+    x=CL.get(x,x)
+    if x in LON and ALT:
+        x=min([y for y in ALT if os.path.exists(RAW+y+'.mp4')],key=lambda y:lc.get(y,0));lc[x]=lc.get(x,0)+1
+    return x
+lc={}
 def vary(x):   # after five uses of one clip, borrow the least used clip of the same kind
     x=CL.get(x,x)
     if not x.isdigit() or r=='r1':return x
@@ -19,6 +27,7 @@ def vary(x):   # after five uses of one clip, borrow the least used clip of the 
         q=[g for g in POOL if x in g]
         if q:x=min(q[0],key=lambda y:cnt.get(y,0))
     cnt[x]=cnt.get(x,0)+1;return x
+for R_ in rows:R_[1]=[lon(x) for x in R_[1]]
 if full:
     for R_ in rows:R_[1]=[vary(x) for x in R_[1]]
 cards=[]
@@ -47,7 +56,7 @@ for s in S:
     if m:
         k=m[1];a=json.loads(m[2]) if m[2] else {}
         if k=='chapter':a=json.loads(s[3]);s[3]=''
-        key=hashlib.md5(json.dumps([k,a,n,w,2]).encode()).hexdigest()[:12];s+=[f'{B}sc/{key}.mp4'];J.append(dict(o=s[4],s=k,a=a,d=n/24,w=w,h=h))
+        key=hashlib.md5(json.dumps([k,a,n,w,3 if k=='frame' and w<h else 2]).encode()).hexdigest()[:12];s+=[f'{B}sc/{key}.mp4'];J.append(dict(o=s[4],s=k,a=a,d=n/24,w=w,h=h))
         if k in('count','phones','word'):hits.append(s[0]/24)
         if k=='chat':pings.append(s[0]/24+.4)
     else:
