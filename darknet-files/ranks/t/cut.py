@@ -56,7 +56,7 @@ for s in S:
     if m:
         k=m[1];a=json.loads(m[2]) if m[2] else {}
         if k=='chapter':a=json.loads(s[3]);s[3]=''
-        key=hashlib.md5(json.dumps([k,a,n,w,3 if k=='frame' and w<h else 2]).encode()).hexdigest()[:12];s+=[f'{B}sc/{key}.mp4'];J.append(dict(o=s[4],s=k,a=a,d=n/24,w=w,h=h))
+        key=hashlib.md5(json.dumps([k,a,n,w,(4 if a.get('n')==2 else 3) if k=='frame' and w<h else 2]).encode()).hexdigest()[:12];s+=[f'{B}sc/{key}.mp4'];J.append(dict(o=s[4],s=k,a=a,d=n/24,w=w,h=h))
         if k in('count','phones','word'):hits.append(s[0]/24)
         if k=='chat':pings.append(s[0]/24+.4)
     else:
